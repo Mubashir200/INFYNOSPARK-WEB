@@ -242,7 +242,7 @@
     }
 
     .biosecure-stats-hero {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: 1fr;
         gap: 1rem;
     }
 
@@ -250,21 +250,10 @@
     .biosecure-grid-4,
     .why-grid,
     .security-specs-grid,
-    .industries-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 1.5rem;
-    }
-
-    .testimonial-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .faq-grid {
-        grid-template-columns: 1fr;
-    }
-
+    .industries-grid,
     .partner-benefits-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
     }
 
     .blog-layout-container {
@@ -311,7 +300,7 @@
     }
 
     .city-services-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: 1fr;
     }
 
     .trends-info-grid {
@@ -323,120 +312,377 @@
     }
 }
 
-/* Mobile Devices (Under 480px) */
+/* Mobile Devices (Under 480px) — PRECISE MOBILE POLISH */
 @media (max-width: 480px) {
     :root {
         --container-padding: 1rem;
     }
 
-    .city-services-grid {
-        grid-template-columns: 1fr;
+    /* Global Box-Sizing & Overflow Prevention */
+    *, *::before, *::after {
+        box-sizing: border-box !important;
     }
 
-    .flagship-metrics-grid {
-        grid-template-columns: 1fr;
+    html, body, .main-content {
+        overflow-x: hidden !important;
+        width: 100% !important;
+        max-width: 100% !important;
     }
 
-    .flagship-categories-grid {
-        grid-template-columns: 1fr;
+    .container {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+        box-sizing: border-box !important;
     }
 
-    .flagship-wrapper {
-        padding: 2rem 1.25rem;
-    }
-
-
-
-
-
-
-
-
-
-/* Mobile Devices (Under 480px) */
-@media (max-width: 480px) {
-    :root {
-        --container-padding: 1rem;
-    }
-
+    /* Header & Branding Scaling */
     .logo-img {
-        height: 34px;
+        height: 32px !important;
     }
 
     .logo-title {
-        font-size: 1.05rem;
+        font-size: 1.05rem !important;
     }
 
     .logo-subtitle {
-        font-size: 0.58rem;
+        font-size: 0.58rem !important;
     }
 
     .mobile-drawer {
-        width: 85vw;
-        max-width: 320px;
+        width: 85vw !important;
+        max-width: 320px !important;
     }
 
-    .btn {
-        padding: 0.75rem 1.4rem;
-        font-size: 0.88rem;
+    /* Reduced Mobile Section Spacing & Headers */
+    section,
+    .page-header-section,
+    .biosecure-benefits-overview,
+    .testimonials-section,
+    .how-it-works-section,
+    .erp-ecosystem-section,
+    .hardware-features-section,
+    .security-specs-section,
+    .business-plans-section,
+    .city-services-section,
+    .biosecure-flagship-section,
+    .market-trends-section,
+    .services-overview-section,
+    .contact-section,
+    .about-section {
+        padding: 2.5rem 0 !important;
     }
 
-    .glass-card {
-        padding: 1.5rem;
+    .section-header {
+        margin-bottom: 1.5rem !important;
     }
 
-    .stats-grid {
-        grid-template-columns: 1fr 1fr;
-        gap: 1rem;
+    .section-title {
+        font-size: clamp(1.45rem, 5vw, 1.8rem) !important;
+        line-height: 1.25 !important;
     }
 
-    .stat-card {
-        padding: 1.5rem 1rem;
+    .section-description {
+        font-size: 0.9rem !important;
+        line-height: 1.55 !important;
+        margin-bottom: 1.25rem !important;
     }
 
+    /* Compact Mobile Card System */
+    .glass-card,
+    .service-card,
+    .why-card,
+    .biosecure-stat-box,
+    .testimonial-card,
+    .business-plan-card,
+    .city-card,
+    .chart-card,
+    .trend-info-card,
+    .stat-card,
+    .partner-card,
+    .contact-info-card,
+    .blog-card,
+    .blog-post-card,
+    .biosecure-feature-card,
+    .category-card {
+        padding: 18px 16px !important;
+        border-radius: 14px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        box-sizing: border-box !important;
+    }
+
+    .flagship-wrapper {
+        padding: 1.5rem 1.15rem !important;
+        border-radius: 16px !important;
+    }
+
+    /* Compact Icon Areas */
+    .service-icon-box,
+    .why-icon,
+    .biosecure-feature-icon,
+    .mission-icon,
+    .metric-icon {
+        width: 40px !important;
+        height: 40px !important;
+        min-width: 40px !important;
+        font-size: 1.1rem !important;
+        border-radius: 10px !important;
+        margin-bottom: 0.75rem !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+    }
+
+    /* Standalone FontAwesome icons inside cards */
+    .glass-card > i.fa-solid,
+    .glass-card > i.fa-brands {
+        font-size: 1.5rem !important;
+        margin-bottom: 0.65rem !important;
+    }
+
+    /* Single Column Stacking Grids */
     .biosecure-grid-6,
     .biosecure-grid-4,
     .why-grid,
+    .biosecure-stats-hero,
     .security-specs-grid,
     .industries-grid,
+    .testimonial-grid,
+    .business-plans-grid,
+    .city-services-grid,
+    .trends-info-grid,
+    .services-grid,
+    .flagship-categories-grid,
+    .flagship-metrics-grid,
     .partner-benefits-grid,
-    .biosecure-stats-hero,
     .blog-post-card-grid,
     .blog-detail-nav,
     .related-articles-grid,
-    .article-prev-next-nav {
-        grid-template-columns: 1fr;
-    }
-
-
-
-    
-    .stat-number {
-        font-size: 2rem;
-    }
-
-    .stat-label {
-        font-size: 0.75rem;
-    }
-
+    .article-prev-next-nav,
     .service-metrics-grid {
-        grid-template-columns: 1fr;
-    }
-}
-
-
-/* Ultra Small Devices (320px - 360px) */
-@media (max-width: 360px) {
-    .logo-text-group {
-        display: none; /* Keep icon visible to prevent header crowding on 320px */
-    }
-    
-    .drawer-logo .logo-text-group {
-        display: flex;
+        grid-template-columns: 1fr !important;
+        gap: 14px !important;
     }
 
     .stats-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: 1fr 1fr !important;
+        gap: 12px !important;
+    }
+
+    .stat-card {
+        padding: 1.1rem 0.85rem !important;
+    }
+
+    .stat-number {
+        font-size: 1.85rem !important;
+    }
+
+    .stat-label {
+        font-size: 0.75rem !important;
+    }
+
+    /* Why BioSecure Feature Cards */
+    .why-card .service-title {
+        font-size: 1.08rem !important;
+        margin-bottom: 0.4rem !important;
+    }
+
+    .why-card .service-description {
+        font-size: 0.86rem !important;
+        line-height: 1.5 !important;
+        margin-bottom: 0.85rem !important;
+    }
+
+    .plan-checklist {
+        margin-top: 0.75rem !important;
+        gap: 0.45rem !important;
+    }
+
+    .plan-checklist li {
+        font-size: 0.84rem !important;
+        line-height: 1.4 !important;
+        align-items: flex-start !important;
+    }
+
+    .plan-checklist li i {
+        font-size: 0.82rem !important;
+        margin-top: 2px !important;
+    }
+
+    /* Typography Scaling & Wrapping */
+    .service-title,
+    .plan-title,
+    .chart-title,
+    .trend-info-title,
+    .city-name,
+    .flagship-title,
+    .timeline-card-title {
+        font-size: 1.08rem !important;
+        line-height: 1.35 !important;
+        overflow-wrap: break-word !important;
+        word-wrap: break-word !important;
+    }
+
+    .service-description,
+    .plan-desc,
+    .trend-info-desc,
+    .flagship-description,
+    .timeline-card-desc,
+    .testimonial-text {
+        font-size: 0.88rem !important;
+        line-height: 1.55 !important;
+    }
+
+    .section-badge,
+    .timeline-step-badge,
+    .trend-badge,
+    .testimonial-badge {
+        font-size: 0.72rem !important;
+        padding: 0.3rem 0.65rem !important;
+        letter-spacing: 0.03em !important;
+    }
+
+    /* Mobile Buttons & Tap Targets */
+    .btn {
+        padding: 0.75rem 1.15rem !important;
+        font-size: 0.85rem !important;
+        min-height: 44px !important;
+        max-width: 100% !important;
+        box-sizing: border-box !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        text-align: center !important;
+        white-space: normal !important;
+        word-break: break-word !important;
+    }
+
+    .hero-actions,
+    .biosecure-actions {
+        width: 100% !important;
+        gap: 0.75rem !important;
+    }
+
+    .hero-actions .btn,
+    .biosecure-actions .btn {
+        width: 100% !important;
+    }
+
+    /* BioSecure Hero Showcase Hardware Image & Badges */
+    .biosecure-hero-showcase {
+        margin-top: 1.5rem !important;
+        margin-bottom: 1.5rem !important;
+        width: 100% !important;
+    }
+
+    .biosecure-device-img {
+        max-width: 100% !important;
+        height: auto !important;
+        border-radius: 12px !important;
+    }
+
+    .biosecure-hero-badges {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        gap: 0.45rem !important;
+        justify-content: center !important;
+        margin-top: 1rem !important;
+    }
+
+    .biosecure-hero-badge-tag {
+        font-size: 0.72rem !important;
+        padding: 0.35rem 0.65rem !important;
+    }
+
+    /* Market Trends Chart Responsive Fixes */
+    .chart-card {
+        padding: 1.25rem 1rem !important;
+        overflow: hidden !important;
+    }
+
+    .chart-canvas-wrapper {
+        position: relative !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        height: 220px !important;
+        max-height: 220px !important;
+    }
+
+    .chart-canvas-wrapper.doughnut-wrapper {
+        height: 200px !important;
+        max-height: 200px !important;
+    }
+
+    .chart-legend {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        gap: 0.45rem 0.85rem !important;
+        margin-top: 0.85rem !important;
+        font-size: 0.78rem !important;
+    }
+
+    /* Overflow Safeguards */
+    img, video, canvas, svg, table, iframe {
+        max-width: 100% !important;
+        height: auto !important;
+    }
+
+    h1, h2, h3, h4, h5, h6, p, span, a, li {
+        overflow-wrap: break-word !important;
+        word-wrap: break-word !important;
+    }
+}
+
+/* Ultra Small Devices (320px - 359px) — TAILORED DENSE POLISH */
+@media (max-width: 359px) {
+    .logo-text-group {
+        display: none !important; /* Prevent header crowding on 320px */
+    }
+    
+    .drawer-logo .logo-text-group {
+        display: flex !important;
+    }
+
+    .glass-card,
+    .service-card,
+    .why-card,
+    .biosecure-stat-box,
+    .testimonial-card,
+    .business-plan-card,
+    .city-card,
+    .chart-card,
+    .trend-info-card,
+    .stat-card,
+    .partner-card,
+    .contact-info-card,
+    .blog-card,
+    .blog-post-card {
+        padding: 14px 12px !important;
+        border-radius: 12px !important;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    .service-title,
+    .plan-title,
+    .chart-title,
+    .trend-info-title {
+        font-size: 1rem !important;
+    }
+
+    .service-description,
+    .plan-desc,
+    .testimonial-text {
+        font-size: 0.84rem !important;
+    }
+
+    .btn {
+        padding: 0.65rem 1rem !important;
+        font-size: 0.82rem !important;
     }
 }
 
