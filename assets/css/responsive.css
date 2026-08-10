@@ -1,0 +1,452 @@
+/* ==========================================================================
+   INFYNOSPARK TECHNOLOGIES - RESPONSIVE STYLESHEET
+   Comprehensive Media Queries for 320px, 375px, 480px, 768px, 1024px, 1440px+
+   ========================================================================== */
+
+/* Large Desktop Screens (1440px and above) */
+@media (min-width: 1440px) {
+    :root {
+        --container-max-width: 1360px;
+    }
+}
+
+/* Standard Laptops & Desktops (Under 1200px) */
+@media (max-width: 1200px) {
+    .nav-list {
+        gap: 1.25rem;
+    }
+    
+    .nav-link {
+        font-size: 0.9rem;
+    }
+    
+    .footer-grid {
+        grid-template-columns: 1.2fr 0.9fr 0.9fr 1.1fr;
+        gap: 2rem;
+    }
+}
+
+/* Tablets & Small Laptops (Under 992px) */
+@media (max-width: 992px) {
+    /* Hide Desktop Navigation & Show Hamburger */
+    .desktop-nav,
+    .header-cta-group {
+        display: none !important;
+    }
+
+    .mobile-hamburger {
+        display: flex;
+    }
+
+    .site-header {
+        height: 70px;
+    }
+
+    .main-content {
+        padding-top: 70px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 2.5rem;
+    }
+    
+    .footer-brand-col {
+        grid-column: 1 / -1;
+    }
+
+    .section-title {
+        font-size: 2.1rem;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.25rem;
+    }
+
+    .hero-section {
+        padding: 4rem 0 3.5rem;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    .biosecure-grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+
+    .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    /* Section Reorder Responsive Grids */
+    .business-plans-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    .city-services-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+    }
+
+    .flagship-wrapper {
+        padding: 2.5rem 2rem;
+    }
+
+    .flagship-metrics-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+
+    .flagship-categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+
+    .trends-charts-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .trends-info-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.25rem;
+    }
+
+}
+
+/* Tablets (Under 768px) */
+@media (max-width: 768px) {
+    :root {
+        --container-padding: 1.25rem;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .footer-bottom-flex {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    .legal-links {
+        justify-content: center;
+    }
+
+    .section-title {
+        font-size: 1.85rem;
+    }
+    
+    .section-description {
+        font-size: 0.98rem;
+    }
+    
+    .hero-actions {
+        flex-direction: column;
+        width: 100%;
+        max-width: 320px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .hero-actions .btn {
+        width: 100%;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .biosecure-cards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .biosecure-mini-stats {
+        flex-wrap: wrap;
+        gap: 1.25rem;
+    }
+
+    .biosecure-actions {
+        flex-direction: column;
+    }
+
+    .biosecure-actions .btn {
+        width: 100%;
+    }
+
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Our Approach Timeline Mobile Transformation */
+    .timeline-line {
+        left: 24px;
+        transform: none;
+    }
+
+    .timeline-item {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-bottom: 2.5rem;
+    }
+
+    .timeline-item.left,
+    .timeline-item.right {
+        justify-content: flex-start;
+    }
+
+    .timeline-number {
+        left: 24px;
+        transform: translateX(-50%);
+        width: 40px;
+        height: 40px;
+        font-size: 0.95rem;
+    }
+
+    .timeline-card {
+        width: calc(100% - 64px) !important;
+        margin-left: 64px !important;
+    }
+
+    .mission-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-detail-grid,
+    .service-detail-grid.reverse {
+        grid-template-columns: 1fr;
+        direction: ltr !important;
+        gap: 2.5rem;
+    }
+
+    .service-detail-content {
+        order: 1;
+    }
+
+    .service-detail-card-preview {
+        order: 2;
+    }
+
+
+    .service-feature-checklist {
+        grid-template-columns: 1fr;
+    }
+
+    .biosecure-stats-hero {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+
+    .biosecure-grid-6,
+    .biosecure-grid-4,
+    .why-grid,
+    .security-specs-grid,
+    .industries-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    .testimonial-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .faq-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .partner-benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .blog-layout-container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .blog-sidebar {
+        position: static;
+        top: auto;
+    }
+
+    .blog-post-card-grid,
+    .related-articles-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+
+
+
+    .blog-featured-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+
+    .form-row-2 {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    /* Section Reorder 768px Stacking */
+    .business-plans-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .city-services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .trends-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pie-legend {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Mobile Devices (Under 480px) */
+@media (max-width: 480px) {
+    :root {
+        --container-padding: 1rem;
+    }
+
+    .city-services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .flagship-metrics-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .flagship-categories-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .flagship-wrapper {
+        padding: 2rem 1.25rem;
+    }
+
+
+
+
+
+
+
+
+
+/* Mobile Devices (Under 480px) */
+@media (max-width: 480px) {
+    :root {
+        --container-padding: 1rem;
+    }
+
+    .logo-img {
+        height: 34px;
+    }
+
+    .logo-title {
+        font-size: 1.05rem;
+    }
+
+    .logo-subtitle {
+        font-size: 0.58rem;
+    }
+
+    .mobile-drawer {
+        width: 85vw;
+        max-width: 320px;
+    }
+
+    .btn {
+        padding: 0.75rem 1.4rem;
+        font-size: 0.88rem;
+    }
+
+    .glass-card {
+        padding: 1.5rem;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+    }
+
+    .stat-card {
+        padding: 1.5rem 1rem;
+    }
+
+    .biosecure-grid-6,
+    .biosecure-grid-4,
+    .why-grid,
+    .security-specs-grid,
+    .industries-grid,
+    .partner-benefits-grid,
+    .biosecure-stats-hero,
+    .blog-post-card-grid,
+    .blog-detail-nav,
+    .related-articles-grid,
+    .article-prev-next-nav {
+        grid-template-columns: 1fr;
+    }
+
+
+
+    
+    .stat-number {
+        font-size: 2rem;
+    }
+
+    .stat-label {
+        font-size: 0.75rem;
+    }
+
+    .service-metrics-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Ultra Small Devices (320px - 360px) */
+@media (max-width: 360px) {
+    .logo-text-group {
+        display: none; /* Keep icon visible to prevent header crowding on 320px */
+    }
+    
+    .drawer-logo .logo-text-group {
+        display: flex;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Reduced Motion Preference for Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    *, ::before, ::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
