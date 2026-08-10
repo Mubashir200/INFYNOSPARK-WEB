@@ -716,8 +716,8 @@ include __DIR__ . '/includes/navbar.php';
                     <p class="service-description">
                         Proactive infrastructure management and dedicated engineers guaranteeing continuous service availability.
                     </p>
-                </div>
             </div>
+        </div>
     </section>
 </main>
 

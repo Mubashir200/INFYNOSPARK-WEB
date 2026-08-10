@@ -2798,6 +2798,8 @@ textarea.form-control {
     font-size: 0.9rem;
     margin: 1.25rem 0 2rem;
     flex-wrap: wrap;
+}
+
 .article-back-link {
     display: inline-flex;
     align-items: center;
