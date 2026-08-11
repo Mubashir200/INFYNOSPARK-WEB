@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 if (!defined('INFYNOSPARK_INIT')) {
     require_once __DIR__ . '/config.php';
 }
@@ -15,7 +15,7 @@ if (!defined('INFYNOSPARK_INIT')) {
                 <a href="<?php echo url('index.php'); ?>" class="brand-logo footer-logo">
                     <img src="<?php echo asset('images/logo.png'); ?>" alt="INFYNOSPARK TECHNOLOGIES Logo" class="logo-img">
                     <div class="logo-text-group">
-                        <span class="logo-title">INFYNOSPARK</span>
+                        <span class="logo-title"><span class="logo-title-infyno">INFYNO</span><span class="logo-title-spark">SPARK</span></span>
                         <span class="logo-subtitle">TECHNOLOGIES</span>
                     </div>
                 </a>
@@ -28,6 +28,7 @@ if (!defined('INFYNOSPARK_INIT')) {
                     <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
                     <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
                     <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
                 </div>
             </div>
 
@@ -38,7 +39,7 @@ if (!defined('INFYNOSPARK_INIT')) {
                     <li><a href="<?php echo url('index.php'); ?>"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
                     <li><a href="<?php echo url('pages/about.php'); ?>"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
                     <li><a href="<?php echo url('pages/services.php'); ?>"><i class="fa-solid fa-chevron-right"></i> Our Services</a></li>
-                    <li><a href="<?php echo url('pages/biosecure.php'); ?>"><i class="fa-solid fa-chevron-right"></i> BioSecure Product</a></li>
+                    <li><a href="<?php echo url('pages/BioInfyno.php'); ?>"><i class="fa-solid fa-chevron-right"></i> BioInfyno Product</a></li>
                     <li><a href="<?php echo url('pages/blog.php'); ?>"><i class="fa-solid fa-chevron-right"></i> News & Insights</a></li>
                     <li><a href="<?php echo url('pages/contact.php'); ?>"><i class="fa-solid fa-chevron-right"></i> Contact Us</a></li>
                 </ul>
@@ -98,3 +99,4 @@ if (!defined('INFYNOSPARK_INIT')) {
 <script src="<?php echo asset('js/main.js'); ?>"></script>
 </body>
 </html>
+

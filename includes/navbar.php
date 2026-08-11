@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 if (!defined('INFYNOSPARK_INIT')) {
     require_once __DIR__ . '/config.php';
 }
@@ -11,7 +11,7 @@ $current_page = $current_page ?? 'home';
         <a href="<?php echo url('index.php'); ?>" class="brand-logo" aria-label="INFYNOSPARK TECHNOLOGIES Home">
             <img src="<?php echo asset('images/logo.png'); ?>" alt="INFYNOSPARK TECHNOLOGIES Logo" class="logo-img">
             <div class="logo-text-group">
-                <span class="logo-title">INFYNOSPARK</span>
+                <span class="logo-title"><span class="logo-title-infyno">INFYNO</span><span class="logo-title-spark">SPARK</span></span>
                 <span class="logo-subtitle">TECHNOLOGIES</span>
             </div>
         </a>
@@ -26,8 +26,8 @@ $current_page = $current_page ?? 'home';
                     <a href="<?php echo url('pages/services.php'); ?>" class="nav-link <?php echo is_active('services', $current_page); ?>">Services</a>
                 </li>
                 <li class="nav-item">
-                    <a href="<?php echo url('pages/biosecure.php'); ?>" class="nav-link <?php echo is_active('biosecure', $current_page); ?>">
-                        <span class="biosecure-badge">BioSecure</span>
+                    <a href="<?php echo url('pages/BioInfyno.php'); ?>" class="nav-link <?php echo is_active('BioInfyno', $current_page); ?>">
+                        <span class="BioInfyno-badge">BioInfyno</span>
                     </a>
                 </li>
                 <li class="nav-item">
@@ -63,7 +63,7 @@ $current_page = $current_page ?? 'home';
         <a href="<?php echo url('index.php'); ?>" class="brand-logo drawer-logo">
             <img src="<?php echo asset('images/logo.png'); ?>" alt="INFYNOSPARK Logo" class="logo-img">
             <div class="logo-text-group">
-                <span class="logo-title">INFYNOSPARK</span>
+                <span class="logo-title"><span class="logo-title-infyno">INFYNO</span><span class="logo-title-spark">SPARK</span></span>
                 <span class="logo-subtitle">TECHNOLOGIES</span>
             </div>
         </a>
@@ -85,8 +85,8 @@ $current_page = $current_page ?? 'home';
                 </a>
             </li>
             <li>
-                <a href="<?php echo url('pages/biosecure.php'); ?>" class="mobile-nav-link <?php echo is_active('biosecure', $current_page); ?>">
-                    <i class="fa-solid fa-fingerprint"></i> BioSecure Product
+                <a href="<?php echo url('pages/BioInfyno.php'); ?>" class="mobile-nav-link <?php echo is_active('BioInfyno', $current_page); ?>">
+                    <i class="fa-solid fa-fingerprint"></i> BioInfyno Product
                 </a>
             </li>
             <li>
@@ -119,3 +119,4 @@ $current_page = $current_page ?? 'home';
         </div>
     </div>
 </aside>
+

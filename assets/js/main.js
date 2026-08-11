@@ -37,7 +37,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
 
-    // Loading Intro Video Screen Handler (First Session Only)
+    // Loading Intro Screen Handler (First Session Only)
     const loadingScreen = document.getElementById('loading-screen');
     const loadingVideo = document.getElementById('loading-video');
 
@@ -61,13 +61,15 @@ document.addEventListener('DOMContentLoaded', () => {
                 });
                 loadingVideo.addEventListener('ended', dismissLoading);
                 loadingVideo.addEventListener('error', dismissLoading);
-                // Safety fallback timeout
-                setTimeout(dismissLoading, 4000);
+                setTimeout(dismissLoading, 3000);
             } else {
-                setTimeout(dismissLoading, 1000);
+                setTimeout(dismissLoading, 1500);
             }
         }
     }
+
+
+
 
 
     // Statistics Counter Animation
@@ -283,6 +285,105 @@ document.addEventListener('DOMContentLoaded', () => {
         } else {
             initCharts();
         }
+    }
+
+    // ==========================================================================
+    // Interactive Golden Particle Horizon Animation over Background Image
+    // ==========================================================================
+    const heroCanvas = document.getElementById('hero-waves-canvas');
+    if (heroCanvas) {
+        const ctx = heroCanvas.getContext('2d');
+        let width, height;
+        let mouse = { x: 0, y: 0, targetX: 0, targetY: 0 };
+        let particles = [];
+
+        const resize = () => {
+            const heroElem = heroCanvas.parentElement;
+            if (heroElem) {
+                width = heroCanvas.width = heroElem.offsetWidth;
+                height = heroCanvas.height = heroElem.offsetHeight;
+                mouse.x = mouse.targetX = width / 2;
+                mouse.y = mouse.targetY = height / 2;
+                initParticles();
+            }
+        };
+
+        const initParticles = () => {
+            particles = [];
+            const count = 45;
+            for (let i = 0; i < count; i++) {
+                particles.push({
+                    x: Math.random() * width,
+                    y: height * (0.65 + Math.random() * 0.3),
+                    radius: Math.random() * 2.2 + 0.8,
+                    color: Math.random() > 0.4 ? '#F5E6A8' : '#D4AF37',
+                    vx: (Math.random() - 0.5) * 0.4,
+                    vy: -Math.random() * 0.6 - 0.2,
+                    opacity: Math.random() * 0.8 + 0.2,
+                    pulseSpeed: Math.random() * 0.03 + 0.01
+                });
+            }
+        };
+
+        window.addEventListener('resize', resize);
+        resize();
+
+        const heroParent = heroCanvas.parentElement;
+        if (heroParent) {
+            heroParent.addEventListener('mousemove', (e) => {
+                const rect = heroParent.getBoundingClientRect();
+                mouse.targetX = e.clientX - rect.left;
+                mouse.targetY = e.clientY - rect.top;
+            });
+        }
+
+        const renderHorizonParticles = () => {
+            mouse.x += (mouse.targetX - mouse.x) * 0.05;
+            mouse.y += (mouse.targetY - mouse.y) * 0.05;
+
+            ctx.clearRect(0, 0, width, height);
+
+            // Dynamic mouse spotlight glow over golden horizon
+            const spotlight = ctx.createRadialGradient(
+                mouse.x, mouse.y, 10,
+                mouse.x, mouse.y, 450
+            );
+            spotlight.addColorStop(0, 'rgba(212, 175, 55, 0.14)');
+            spotlight.addColorStop(0.5, 'rgba(212, 175, 55, 0.03)');
+            spotlight.addColorStop(1, 'rgba(0, 0, 0, 0)');
+            ctx.fillStyle = spotlight;
+            ctx.fillRect(0, 0, width, height);
+
+            // Render and update streaming golden particles
+            particles.forEach((p) => {
+                p.x += p.vx + (mouse.x - width / 2) * 0.0002;
+                p.y += p.vy + (mouse.y - height / 2) * 0.0001;
+                p.opacity += Math.sin(Date.now() * 0.003 * p.pulseSpeed) * 0.015;
+
+                if (p.opacity < 0.1) p.opacity = 0.1;
+                if (p.opacity > 0.9) p.opacity = 0.9;
+
+                if (p.y < height * 0.45 || p.x < 0 || p.x > width) {
+                    p.x = Math.random() * width;
+                    p.y = height * (0.8 + Math.random() * 0.18);
+                    p.opacity = 0.1;
+                }
+
+                ctx.save();
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+                ctx.fillStyle = p.color;
+                ctx.globalAlpha = p.opacity;
+                ctx.shadowColor = '#D4AF37';
+                ctx.shadowBlur = 8;
+                ctx.fill();
+                ctx.restore();
+            });
+
+            requestAnimationFrame(renderHorizonParticles);
+        };
+
+        renderHorizonParticles();
     }
 
     // Console brand output

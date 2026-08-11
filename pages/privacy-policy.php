@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * INFYNOSPARK TECHNOLOGIES - Privacy Policy & Data Governance
  */
@@ -36,7 +36,7 @@ include __DIR__ . '/../includes/navbar.php';
 
                 <h2 style="font-size: 1.6rem; color: var(--color-gold-light); margin-bottom: 1rem;">2. Data Security & Encryption</h2>
                 <p style="color: var(--color-text-muted); font-size: 1rem; line-height: 1.7; margin-bottom: 2rem;">
-                    All client data transmitted through our web services is protected using TLS/SSL encryption. System databases enforce AES-256 bit encryption at rest. Biometric template hashes stored via our BioSecure platform are strictly irreversible and non-reconstructible.
+                    All client data transmitted through our web services is protected using TLS/SSL encryption. System databases enforce AES-256 bit encryption at rest. Biometric template hashes stored via our BioInfyno platform are strictly irreversible and non-reconstructible.
                 </p>
 
                 <h2 style="font-size: 1.6rem; color: var(--color-gold-light); margin-bottom: 1rem;">3. Third-Party Sharing</h2>
@@ -68,3 +68,4 @@ include __DIR__ . '/../includes/navbar.php';
 <?php
 include __DIR__ . '/../includes/footer.php';
 ?>
+

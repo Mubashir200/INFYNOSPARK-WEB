@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * INFYNOSPARK TECHNOLOGIES - Blog Data Repository & Helper Functions
  */
@@ -80,17 +80,17 @@ function get_all_blog_posts() {
             'id' => 4,
             'slug' => 'preventing-identity-spoofing-biometric-auth',
             'title' => 'Preventing Identity Spoofing in Multi-Modal Biometric Auth Systems',
-            'category' => 'BioSecure',
+            'category' => 'BioInfyno',
             'date' => 'July 19, 2026',
-            'author' => 'BioSecure R&amp;D Team',
+            'author' => 'BioInfyno R&amp;D Team',
             'read_time' => '8 min read',
-            'excerpt' => 'Exploring 3D infrared depth sensors and neural anti-spoofing models engineered into BioSecure to defeat physical masks and digital photo attacks.',
+            'excerpt' => 'Exploring 3D infrared depth sensors and neural anti-spoofing models engineered into BioInfyno to defeat physical masks and digital photo attacks.',
             'featured_image' => 'assets/images/blog/blog-4.jpg',
             'content' => '
-                <p class="lead" style="font-size: 1.15rem; color: var(--color-text-white); line-height: 1.8; margin-bottom: 2rem;">Biometric hardware must contend with sophisticated spoofing attempts, including high-resolution 2D photos, video playback, and 3D silicone masks. BioSecure mitigates these threats through multi-spectrum hardware sensing.</p>
+                <p class="lead" style="font-size: 1.15rem; color: var(--color-text-white); line-height: 1.8; margin-bottom: 2rem;">Biometric hardware must contend with sophisticated spoofing attempts, including high-resolution 2D photos, video playback, and 3D silicone masks. BioInfyno mitigates these threats through multi-spectrum hardware sensing.</p>
 
                 <h2 style="color: var(--color-gold-light); font-size: 1.5rem; margin: 2rem 0 1rem;">1. Dual-Camera Infrared Depth Mapping</h2>
-                <p style="color: var(--color-text-body); line-height: 1.8; margin-bottom: 1.5rem;">BioSecure hardware projects thousands of invisible infrared dots onto the subject facial plane. By analyzing the 3D surface curvature, planar screens and flat photo prints are instantly rejected.</p>
+                <p style="color: var(--color-text-body); line-height: 1.8; margin-bottom: 1.5rem;">BioInfyno hardware projects thousands of invisible infrared dots onto the subject facial plane. By analyzing the 3D surface curvature, planar screens and flat photo prints are instantly rejected.</p>
 
                 <h2 style="color: var(--color-gold-light); font-size: 1.5rem; margin: 2rem 0 1rem;">2. Real-Time Micro-Gesture Liveness Detection</h2>
                 <p style="color: var(--color-text-body); line-height: 1.8; margin-bottom: 1.5rem;">Neural liveness detection models analyze subtle physiological indicators such as involuntary ocular micro-tremors and skin reflectance patterns, providing sub-200ms anti-spoofing verification.</p>
@@ -180,17 +180,17 @@ function get_all_blog_posts() {
             'id' => 9,
             'slug' => 'scaling-biometric-attendance-across-500-locations',
             'title' => 'Scaling Biometric Attendance Across 500+ Enterprise Locations',
-            'category' => 'BioSecure',
+            'category' => 'BioInfyno',
             'date' => 'May 24, 2026',
-            'author' => 'BioSecure Hardware Team',
+            'author' => 'BioInfyno Hardware Team',
             'read_time' => '6 min read',
-            'excerpt' => 'How distributed BioSecure hardware kiosks maintain sub-second synchronization with central cloud HRMS platforms across multi-state facilities.',
+            'excerpt' => 'How distributed BioInfyno hardware kiosks maintain sub-second synchronization with central cloud HRMS platforms across multi-state facilities.',
             'featured_image' => 'assets/images/blog/blog-9.jpg',
             'content' => '
                 <p class="lead" style="font-size: 1.15rem; color: var(--color-text-white); line-height: 1.8; margin-bottom: 2rem;">Deploying hardware across geographically dispersed branch offices requires centralized device management, zero-touch firmware pushes, and resilient cloud synchronization.</p>
 
                 <h2 style="color: var(--color-gold-light); font-size: 1.5rem; margin: 2rem 0 1rem;">1. Edge Storage with Asynchronous Webhook Sync</h2>
-                <p style="color: var(--color-text-body); line-height: 1.8; margin-bottom: 1.5rem;">Each BioSecure kiosk operates autonomously. Logs are queued locally and pushed over encrypted HTTPS webhooks with exponential backoff during connectivity interruptions.</p>
+                <p style="color: var(--color-text-body); line-height: 1.8; margin-bottom: 1.5rem;">Each BioInfyno kiosk operates autonomously. Logs are queued locally and pushed over encrypted HTTPS webhooks with exponential backoff during connectivity interruptions.</p>
 
                 <h2 style="color: var(--color-gold-light); font-size: 1.5rem; margin: 2rem 0 1rem;">2. Remote Device Telemetry &amp; Health Monitoring</h2>
                 <p style="color: var(--color-text-body); line-height: 1.8; margin-bottom: 1.5rem;">Central dashboards monitor sensor temperature, uptime, and ambient camera light levels, alerting IT managers before hardware faults impact daily shift check-ins.</p>
@@ -220,17 +220,17 @@ function get_all_blog_posts() {
             'id' => 11,
             'slug' => 'automating-factory-rosters-biometric-erp',
             'title' => 'Automating Factory Shift Rosters with Biometric ERP Integration',
-            'category' => 'BioSecure',
+            'category' => 'BioInfyno',
             'date' => 'April 29, 2026',
             'author' => 'Industrial Automation Division',
             'read_time' => '5 min read',
-            'excerpt' => 'Eliminating manual shift roster calculations, contractor punch fraud, and overtime disputes using real-time BioSecure ERP workflows.',
+            'excerpt' => 'Eliminating manual shift roster calculations, contractor punch fraud, and overtime disputes using real-time BioInfyno ERP workflows.',
             'featured_image' => 'assets/images/blog/blog-11.jpg',
             'content' => '
                 <p class="lead" style="font-size: 1.15rem; color: var(--color-text-white); line-height: 1.8; margin-bottom: 2rem;">Industrial manufacturing plants require complex shift rotations, contractor clearance verification, and instant overtime calculation to maintain smooth production lines.</p>
 
                 <h2 style="color: var(--color-gold-light); font-size: 1.5rem; margin: 2rem 0 1rem;">1. Real-Time Overtime &amp; Shift Rotation Tracking</h2>
-                <p style="color: var(--color-text-body); line-height: 1.8; margin-bottom: 1.5rem;">BioSecure automatically maps clock-in times against assigned shift templates, calculating night differential pay and flagging unauthorized early departures instantly.</p>
+                <p style="color: var(--color-text-body); line-height: 1.8; margin-bottom: 1.5rem;">BioInfyno automatically maps clock-in times against assigned shift templates, calculating night differential pay and flagging unauthorized early departures instantly.</p>
 
                 <h2 style="color: var(--color-gold-light); font-size: 1.5rem; margin: 2rem 0 1rem;">2. Contractor Gate Access Control</h2>
                 <p style="color: var(--color-text-body); line-height: 1.8; margin-bottom: 1.5rem;">Contractor access passes are dynamically validated against daily safety orientation records, barring entry if mandatory safety certifications have expired.</p>
@@ -358,19 +358,19 @@ function get_all_blog_posts() {
         ],
         [
             'id' => 18,
-            'slug' => 'securing-smart-campus-gates-biosecure-college-erp',
-            'title' => 'Securing Smart Campus Gates with BioSecure College ERP',
-            'category' => 'BioSecure',
+            'slug' => 'securing-smart-campus-gates-BioInfyno-college-erp',
+            'title' => 'Securing Smart Campus Gates with BioInfyno College ERP',
+            'category' => 'BioInfyno',
             'date' => 'January 28, 2026',
-            'author' => 'BioSecure Hardware Team',
+            'author' => 'BioInfyno Hardware Team',
             'read_time' => '6 min read',
-            'excerpt' => 'How university campuses streamline 15,000+ daily student entry checks using BioSecure turnstiles and instant hostel check-in software.',
+            'excerpt' => 'How university campuses streamline 15,000+ daily student entry checks using BioInfyno turnstiles and instant hostel check-in software.',
             'featured_image' => 'assets/images/blog/blog-18.jpg',
             'content' => '
                 <p class="lead" style="font-size: 1.15rem; color: var(--color-text-white); line-height: 1.8; margin-bottom: 2rem;">Large university campuses with thousands of resident students require rapid gate authentication without creating bottleneck queues during peak morning lectures.</p>
 
                 <h2 style="color: var(--color-gold-light); font-size: 1.5rem; margin: 2rem 0 1rem;">1. High-Throughput Turnstile Biometrics</h2>
-                <p style="color: var(--color-text-body); line-height: 1.8; margin-bottom: 1.5rem;">BioSecure facial scanning turnstiles authenticate students in under 0.2 seconds per entry, maintaining fluid movement through main university gates.</p>
+                <p style="color: var(--color-text-body); line-height: 1.8; margin-bottom: 1.5rem;">BioInfyno facial scanning turnstiles authenticate students in under 0.2 seconds per entry, maintaining fluid movement through main university gates.</p>
 
                 <h2 style="color: var(--color-gold-light); font-size: 1.5rem; margin: 2rem 0 1rem;">2. Automated Parent SMS &amp; Hostel Check-In Verification</h2>
                 <p style="color: var(--color-text-body); line-height: 1.8; margin-bottom: 1.5rem;">Hostel check-in logs automatically notify guardians of curfew compliance, ensuring student safety while cutting administrative paperwork by 100%.</p>
@@ -385,7 +385,7 @@ function get_blog_categories() {
         'Web Architecture',
         'AI & Data Science',
         'Cloud & Security',
-        'BioSecure',
+        'BioInfyno',
         'Business Intelligence',
         'Mobile Engineering',
         'Digital Marketing'
@@ -499,4 +499,5 @@ function get_related_blog_posts($current_id, $limit = 3) {
     
     return array_slice($related, 0, $limit);
 }
+
 

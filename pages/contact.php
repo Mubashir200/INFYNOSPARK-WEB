@@ -1,11 +1,11 @@
-<?php
+﻿<?php
 /**
  * INFYNOSPARK TECHNOLOGIES - Contact Us & Project Inquiry Page
  */
 require_once __DIR__ . '/../includes/config.php';
 
 $page_title = "Contact Us — Project Inquiries & Enterprise Support | INFYNOSPARK";
-$page_description = "Get in touch with INFYNOSPARK TECHNOLOGIES. Discuss custom web platforms, mobile apps, AI solutions, or request a BioSecure product demonstration.";
+$page_description = "Get in touch with INFYNOSPARK TECHNOLOGIES. Discuss custom web platforms, mobile apps, AI solutions, or request a BioInfyno product demonstration.";
 $current_page = "contact";
 
 // Form Processing State
@@ -200,7 +200,7 @@ include __DIR__ . '/../includes/navbar.php';
                                 <option value="Business Intelligence" <?php echo ($service === 'Business Intelligence' || $service === 'bi') ? 'selected' : ''; ?>>Business Intelligence</option>
                                 <option value="Managed IT Services" <?php echo ($service === 'Managed IT Services' || $service === 'managed-it') ? 'selected' : ''; ?>>Managed IT Services</option>
                                 <option value="Digital Marketing" <?php echo ($service === 'Digital Marketing' || $service === 'digital-marketing') ? 'selected' : ''; ?>>Digital Marketing</option>
-                                <option value="BioSecure" <?php echo ($service === 'BioSecure' || $service === 'biosecure' || $service === 'biosecure-spec') ? 'selected' : ''; ?>>BioSecure</option>
+                                <option value="BioInfyno" <?php echo ($service === 'BioInfyno' || $service === 'BioInfyno' || $service === 'BioInfyno-spec') ? 'selected' : ''; ?>>BioInfyno</option>
                                 <option value="Other / Custom Solution" <?php echo ($service === 'Other / Custom Solution' || $service === 'custom') ? 'selected' : ''; ?>>Other / Custom Solution</option>
                             </select>
                         </div>
@@ -267,11 +267,11 @@ include __DIR__ . '/../includes/navbar.php';
                 <!-- FAQ Item 3 -->
                 <div class="faq-accordion-card glass-card">
                     <div class="faq-accordion-header">
-                        <h3 style="font-family: var(--font-heading); font-size: 1.1rem; color: var(--color-text-white); margin: 0;">Is BioSecure integrable with our existing HRMS or ERP?</h3>
+                        <h3 style="font-family: var(--font-heading); font-size: 1.1rem; color: var(--color-text-white); margin: 0;">Is BioInfyno integrable with our existing HRMS or ERP?</h3>
                         <i class="fa-solid fa-plus faq-toggle-icon" style="color: var(--color-gold-primary); transition: transform 0.3s ease;"></i>
                     </div>
                     <div class="faq-accordion-body">
-                        <p style="color: var(--color-text-muted); line-height: 1.7; margin: 0; padding-top: 1rem;">Yes. BioSecure features a RESTful API and webhook integration engine designed for automated sync with SAP, Oracle, Workday, Darwinbox, and custom SQL databases.</p>
+                        <p style="color: var(--color-text-muted); line-height: 1.7; margin: 0; padding-top: 1rem;">Yes. BioInfyno features a RESTful API and webhook integration engine designed for automated sync with SAP, Oracle, Workday, Darwinbox, and custom SQL databases.</p>
                     </div>
                 </div>
 
@@ -309,3 +309,4 @@ document.addEventListener('DOMContentLoaded', function() {
 <?php
 include __DIR__ . '/../includes/footer.php';
 ?>
+

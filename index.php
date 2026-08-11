@@ -18,15 +18,17 @@ include __DIR__ . '/includes/header.php';
     }
 </script>
 <div class="loading-screen" id="loading-screen" aria-hidden="true">
-    <video id="loading-video" autoplay muted playsinline class="loading-video">
-        <source src="<?php echo asset('videos/loading.mp4'); ?>" type="video/mp4">
-    </video>
+    <div class="loading-logo-wrapper">
+        <img src="<?php echo asset('images/logo.png'); ?>" alt="INFYNOSPARK TECHNOLOGIES Logo" class="loading-logo">
+    </div>
 </div>
+
 
 
 <?php
 include __DIR__ . '/includes/navbar.php';
 ?>
+
 
 <main class="main-content">
     <!-- Homepage Hero Section -->
@@ -34,6 +36,10 @@ include __DIR__ . '/includes/navbar.php';
         <!-- Background Atmosphere & Grid Pattern -->
         <div class="hero-bg-glow"></div>
         <div class="hero-grid-pattern"></div>
+        <div class="hero-horizon-banner" aria-hidden="true">
+            <img src="<?php echo asset('images/hero-horizon-bg.png'); ?>" alt="" class="horizon-art-img">
+        </div>
+        <canvas id="hero-waves-canvas" class="hero-waves-canvas" aria-hidden="true"></canvas>
 
         <div class="container">
             <div class="hero-content-wrapper">
@@ -311,132 +317,132 @@ include __DIR__ . '/includes/navbar.php';
         </div>
     </section>
 
-    <!-- 2. IT Services Across Major Indian Cities Section -->
+    <!-- 2. Global IT Services & Infrastructure Section -->
     <section class="city-services-section" id="city-services">
         <div class="container">
             <div class="section-header">
-                <div class="section-badge">Pan-India Presence</div>
-                <h2 class="section-title">IT Services Across <span class="gold-text-gradient">Major Indian Cities</span></h2>
+                <div class="section-badge">Global Presence</div>
+                <h2 class="section-title">IT Services & Enterprise Solutions <span class="gold-text-gradient">Worldwide</span></h2>
                 <p class="section-description">
-                    Delivering web development, mobile apps, data science, and digital marketing solutions to businesses across India.
+                    Delivering web development, mobile apps, data science AI, and managed IT solutions to enterprise clients globally.
                 </p>
             </div>
 
             <div class="city-services-grid">
-                <!-- City 1 -->
+                <!-- Global Hub 1 -->
+                <div class="city-card glass-card">
+                    <h3 class="city-name">New York</h3>
+                    <ul class="city-services-list">
+                        <li>Web Development</li>
+                        <li>Mobile App Development</li>
+                        <li>Data Science & AI</li>
+                    </ul>
+                </div>
+
+                <!-- Global Hub 2 -->
+                <div class="city-card glass-card">
+                    <h3 class="city-name">London</h3>
+                    <ul class="city-services-list">
+                        <li>Web Development</li>
+                        <li>Mobile App Development</li>
+                        <li>Data Science & AI</li>
+                    </ul>
+                </div>
+
+                <!-- Global Hub 3 -->
+                <div class="city-card glass-card">
+                    <h3 class="city-name">Singapore</h3>
+                    <ul class="city-services-list">
+                        <li>Web Development</li>
+                        <li>Mobile App Development</li>
+                        <li>Data Science & AI</li>
+                    </ul>
+                </div>
+
+                <!-- Global Hub 4 -->
+                <div class="city-card glass-card">
+                    <h3 class="city-name">Dubai</h3>
+                    <ul class="city-services-list">
+                        <li>Web Development</li>
+                        <li>Mobile App Development</li>
+                        <li>Data Science & AI</li>
+                    </ul>
+                </div>
+
+                <!-- Global Hub 5 -->
+                <div class="city-card glass-card">
+                    <h3 class="city-name">San Francisco</h3>
+                    <ul class="city-services-list">
+                        <li>Web Development</li>
+                        <li>Mobile App Development</li>
+                        <li>Data Science & AI</li>
+                    </ul>
+                </div>
+
+                <!-- Global Hub 6 -->
+                <div class="city-card glass-card">
+                    <h3 class="city-name">Tokyo</h3>
+                    <ul class="city-services-list">
+                        <li>Web Development</li>
+                        <li>Mobile App Development</li>
+                        <li>Data Science & AI</li>
+                    </ul>
+                </div>
+
+                <!-- Global Hub 7 -->
+                <div class="city-card glass-card">
+                    <h3 class="city-name">Sydney</h3>
+                    <ul class="city-services-list">
+                        <li>Web Development</li>
+                        <li>Mobile App Development</li>
+                        <li>Data Science & AI</li>
+                    </ul>
+                </div>
+
+                <!-- Global Hub 8 -->
+                <div class="city-card glass-card">
+                    <h3 class="city-name">Toronto</h3>
+                    <ul class="city-services-list">
+                        <li>Web Development</li>
+                        <li>Mobile App Development</li>
+                        <li>Data Science & AI</li>
+                    </ul>
+                </div>
+
+                <!-- Global Hub 9 -->
+                <div class="city-card glass-card">
+                    <h3 class="city-name">Berlin</h3>
+                    <ul class="city-services-list">
+                        <li>Web Development</li>
+                        <li>Mobile App Development</li>
+                        <li>Data Science & AI</li>
+                    </ul>
+                </div>
+
+                <!-- Global Hub 10 -->
                 <div class="city-card glass-card">
                     <h3 class="city-name">Mumbai</h3>
                     <ul class="city-services-list">
                         <li>Web Development</li>
                         <li>Mobile App Development</li>
-                        <li>Data Science</li>
-                    </ul>
-                </div>
-
-                <!-- City 2 -->
-                <div class="city-card glass-card">
-                    <h3 class="city-name">Delhi</h3>
-                    <ul class="city-services-list">
-                        <li>Web Development</li>
-                        <li>Mobile App Development</li>
-                        <li>Data Science</li>
-                    </ul>
-                </div>
-
-                <!-- City 3 -->
-                <div class="city-card glass-card">
-                    <h3 class="city-name">Bangalore</h3>
-                    <ul class="city-services-list">
-                        <li>Web Development</li>
-                        <li>Mobile App Development</li>
-                        <li>Data Science</li>
-                    </ul>
-                </div>
-
-                <!-- City 4 -->
-                <div class="city-card glass-card">
-                    <h3 class="city-name">Hyderabad</h3>
-                    <ul class="city-services-list">
-                        <li>Web Development</li>
-                        <li>Mobile App Development</li>
-                        <li>Data Science</li>
-                    </ul>
-                </div>
-
-                <!-- City 5 -->
-                <div class="city-card glass-card">
-                    <h3 class="city-name">Chennai</h3>
-                    <ul class="city-services-list">
-                        <li>Web Development</li>
-                        <li>Mobile App Development</li>
-                        <li>Data Science</li>
-                    </ul>
-                </div>
-
-                <!-- City 6 -->
-                <div class="city-card glass-card">
-                    <h3 class="city-name">Kolkata</h3>
-                    <ul class="city-services-list">
-                        <li>Web Development</li>
-                        <li>Mobile App Development</li>
-                        <li>Data Science</li>
-                    </ul>
-                </div>
-
-                <!-- City 7 -->
-                <div class="city-card glass-card">
-                    <h3 class="city-name">Pune</h3>
-                    <ul class="city-services-list">
-                        <li>Web Development</li>
-                        <li>Mobile App Development</li>
-                        <li>Data Science</li>
-                    </ul>
-                </div>
-
-                <!-- City 8 -->
-                <div class="city-card glass-card">
-                    <h3 class="city-name">Ahmedabad</h3>
-                    <ul class="city-services-list">
-                        <li>Web Development</li>
-                        <li>Mobile App Development</li>
-                        <li>Data Science</li>
-                    </ul>
-                </div>
-
-                <!-- City 9 -->
-                <div class="city-card glass-card">
-                    <h3 class="city-name">Jaipur</h3>
-                    <ul class="city-services-list">
-                        <li>Web Development</li>
-                        <li>Mobile App Development</li>
-                        <li>Data Science</li>
-                    </ul>
-                </div>
-
-                <!-- City 10 -->
-                <div class="city-card glass-card">
-                    <h3 class="city-name">Chandigarh</h3>
-                    <ul class="city-services-list">
-                        <li>Web Development</li>
-                        <li>Mobile App Development</li>
-                        <li>Data Science</li>
+                        <li>Data Science & AI</li>
                     </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 3. Our Flagship Product (BioSecure ERP Showcase) -->
-    <section class="biosecure-flagship-section" id="biosecure-preview">
+    <!-- 3. Our Flagship Product (BioInfyno ERP Showcase) -->
+    <section class="BioInfyno-flagship-section" id="BioInfyno-preview">
         <div class="container">
             <div class="flagship-wrapper glass-card">
                 <div class="flagship-header">
                     <div class="section-badge"><i class="fa-solid fa-shield-halved"></i> Our Flagship Product</div>
                     <h2 class="flagship-title">
-                        BioSecure — <span class="gold-text-gradient">World's First Self-Claiming Biometric ERP</span>
+                        BioInfyno — <span class="gold-text-gradient">World's First Self-Claiming Biometric ERP</span>
                     </h2>
                     <p class="flagship-description">
-                        AI-powered attendance, payroll, and operations for gyms, offices, schools, retail, factories, hospitals, coaching institutes, and colleges — powered by our in-house manufactured BioSecure Fingerprint Device. Rs 9,500 one-time + subscription. 100% Made in India.
+                        AI-powered attendance, payroll, and operations for gyms, offices, schools, retail, factories, hospitals, coaching institutes, and colleges — powered by our in-house manufactured BioInfyno Fingerprint Device. Rs 9,500 one-time + subscription. 100% Made in India.
                     </p>
                 </div>
 
@@ -502,8 +508,8 @@ include __DIR__ . '/includes/navbar.php';
 
                 <!-- Flagship CTA -->
                 <div class="flagship-cta-wrapper">
-                    <a href="<?php echo url('pages/biosecure.php'); ?>" class="btn btn-gold btn-pill">
-                        <span>EXPLORE BIOSECURE ECOSYSTEM</span>
+                    <a href="<?php echo url('pages/BioInfyno.php'); ?>" class="btn btn-gold btn-pill">
+                        <span>EXPLORE BioInfyno ECOSYSTEM</span>
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
                 </div>
@@ -605,3 +611,4 @@ include __DIR__ . '/includes/navbar.php';
 <?php
 include __DIR__ . '/includes/footer.php';
 ?>
+

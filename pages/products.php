@@ -1,11 +1,11 @@
-<?php
+﻿<?php
 /**
  * INFYNOSPARK TECHNOLOGIES - Enterprise Products Suite
  */
 require_once __DIR__ . '/../includes/config.php';
 
 $page_title = "Enterprise Products — Software & Hardware Solutions";
-$page_description = "Explore software products and solutions engineered by INFYNOSPARK TECHNOLOGIES including BioSecure, InfynoAnalytics, and CloudShield.";
+$page_description = "Explore software products and solutions engineered by INFYNOSPARK TECHNOLOGIES including BioInfyno, InfynoAnalytics, and CloudShield.";
 $current_page = "products";
 
 include __DIR__ . '/../includes/header.php';
@@ -25,25 +25,25 @@ include __DIR__ . '/../includes/navbar.php';
         </div>
     </section>
 
-    <!-- Flagship Product: BioSecure -->
-    <section class="biosecure-feature-section" style="padding: 3rem 0 5rem;">
+    <!-- Flagship Product: BioInfyno -->
+    <section class="BioInfyno-feature-section" style="padding: 3rem 0 5rem;">
         <div class="container">
             <div class="glass-card" style="padding: 3.5rem 3rem; border-color: var(--color-gold-border-light);">
-                <div class="biosecure-grid">
+                <div class="BioInfyno-grid">
                     <div>
                         <div class="section-badge">Flagship Product</div>
                         <h2 style="font-size: 2.4rem; margin: 0.75rem 0 1rem;">
-                            BioSecure — <span class="gold-text-gradient">Biometric Access Intelligence</span>
+                            BioInfyno — <span class="gold-text-gradient">Biometric Access Intelligence</span>
                         </h2>
                         <p style="color: var(--color-text-muted); font-size: 1.05rem; line-height: 1.7; margin-bottom: 1.75rem;">
                             Our core biometric verification platform delivering sub-second 3D facial liveness detection, encrypted fingerprint template matching, and automated workforce shift tracking.
                         </p>
-                        <div class="biosecure-actions">
-                            <a href="<?php echo url('pages/biosecure.php'); ?>" class="btn btn-gold">
-                                <span>EXPLORE BIOSECURE</span>
+                        <div class="BioInfyno-actions">
+                            <a href="<?php echo url('pages/BioInfyno.php'); ?>" class="btn btn-gold">
+                                <span>EXPLORE BioInfyno</span>
                                 <i class="fa-solid fa-arrow-right"></i>
                             </a>
-                            <a href="<?php echo url('pages/contact.php?product=biosecure'); ?>" class="btn btn-outline-gold">
+                            <a href="<?php echo url('pages/contact.php?product=BioInfyno'); ?>" class="btn btn-outline-gold">
                                 <span>REQUEST DEMO</span>
                                 <i class="fa-solid fa-paper-plane"></i>
                             </a>
@@ -112,3 +112,4 @@ include __DIR__ . '/../includes/navbar.php';
 <?php
 include __DIR__ . '/../includes/footer.php';
 ?>
+

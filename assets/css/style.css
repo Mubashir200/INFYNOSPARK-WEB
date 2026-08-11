@@ -180,16 +180,30 @@ button {
     pointer-events: none;
 }
 
-.loading-video {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-    border: none;
-    border-radius: 0;
-    box-shadow: none;
-    outline: none;
+.loading-logo-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
 }
+
+.loading-logo {
+    max-width: 220px;
+    max-height: 180px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 0 20px rgba(212, 175, 55, 0.6));
+    animation: preloaderLogoPulse 1.8s ease-in-out infinite alternate;
+}
+
+@keyframes preloaderLogoPulse {
+    0% { transform: scale(0.96); filter: drop-shadow(0 0 12px rgba(212, 175, 55, 0.4)); }
+    100% { transform: scale(1.04); filter: drop-shadow(0 0 28px rgba(212, 175, 55, 0.8)); }
+}
+
+
+
 
 /* --------------------------------------------------------------------------
    3. LAYOUT & CONTAINER UTILITIES
@@ -381,7 +395,19 @@ button {
     font-size: 1.25rem;
     font-weight: 800;
     letter-spacing: 0.08em;
-    color: var(--color-text-white);
+}
+
+.logo-title-infyno {
+    color: #FFFFFF;
+}
+
+.logo-title-spark {
+    background: linear-gradient(135deg, #F5E6A8 0%, #D4AF37 50%, #AA851D 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: var(--color-gold-primary);
+    display: inline-block;
 }
 
 .logo-subtitle {
@@ -389,7 +415,7 @@ button {
     font-size: 0.65rem;
     font-weight: 600;
     letter-spacing: 0.25em;
-    color: var(--color-gold-primary);
+    color: #FFFFFF;
     margin-top: 2px;
 }
 
@@ -434,7 +460,7 @@ button {
     width: 100%;
 }
 
-.biosecure-badge {
+.BioInfyno-badge {
     background: rgba(212, 175, 55, 0.12);
     color: var(--color-gold-light);
     border: 1px solid var(--color-gold-border);
@@ -445,7 +471,7 @@ button {
     transition: var(--transition-fast);
 }
 
-.nav-link:hover .biosecure-badge, .nav-link.active .biosecure-badge {
+.nav-link:hover .BioInfyno-badge, .nav-link.active .BioInfyno-badge {
     background: var(--color-gold-primary);
     color: #030303;
     box-shadow: 0 0 10px rgba(212, 175, 55, 0.4);
@@ -828,7 +854,7 @@ button {
 /* Card Sub-Elements Hover Micro-Interactions */
 .service-card:hover .service-icon-box,
 .why-card:hover .why-icon,
-.biosecure-feature-card:hover .biosecure-feature-icon,
+.BioInfyno-feature-card:hover .BioInfyno-feature-icon,
 .mission-card:hover .mission-icon {
     transform: translateY(-3px) scale(1.08);
     color: var(--color-gold-light);
@@ -921,9 +947,32 @@ button {
    -------------------------------------------------------------------------- */
 .hero-section {
     position: relative;
-    padding: 6rem 0 5rem;
+    padding: 2.25rem 0 3.5rem;
     overflow: hidden;
-    background: radial-gradient(circle at 50% 30%, rgba(212, 175, 55, 0.07) 0%, rgba(3, 3, 3, 0.95) 70%);
+    background-color: #030303;
+}
+
+.hero-horizon-banner {
+    position: absolute;
+    top: 140px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 1440px;
+    height: 480px;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.horizon-art-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center bottom;
+    opacity: 0.95;
+    mask-image: linear-gradient(180deg, rgba(0,0,0,0.1) 0%, rgba(0,0,0,1) 15%, rgba(0,0,0,1) 85%, rgba(0,0,0,0) 100%);
+    -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,0.1) 0%, rgba(0,0,0,1) 15%, rgba(0,0,0,1) 85%, rgba(0,0,0,0) 100%);
 }
 
 .hero-bg-glow {
@@ -955,6 +1004,17 @@ button {
     z-index: 0;
 }
 
+/* Hero Interactive Liquid Gold Wave Threads Canvas */
+.hero-waves-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
 .hero-content-wrapper {
     position: relative;
     z-index: 1;
@@ -977,7 +1037,7 @@ button {
     font-weight: 600;
     letter-spacing: 0.12em;
     text-transform: uppercase;
-    margin-bottom: 2rem;
+    margin-bottom: 1.15rem;
     box-shadow: 0 0 15px rgba(212, 175, 55, 0.1);
 }
 
@@ -991,7 +1051,7 @@ button {
     font-weight: 800;
     line-height: 1.15;
     letter-spacing: -0.02em;
-    margin-bottom: 1.5rem;
+    margin-bottom: 1.15rem;
 }
 
 .hero-headline .headline-white {
@@ -1197,9 +1257,9 @@ button {
 }
 
 /* --------------------------------------------------------------------------
-   12. BIOSECURE SECTION STYLES
+   12. BioInfyno SECTION STYLES
    -------------------------------------------------------------------------- */
-.biosecure-section {
+.BioInfyno-section {
     padding: 6rem 0;
     position: relative;
     background: radial-gradient(circle at 80% 50%, rgba(212, 175, 55, 0.05) 0%, transparent 60%);
@@ -1207,34 +1267,34 @@ button {
     border-bottom: 1px solid rgba(212, 175, 55, 0.1);
 }
 
-.biosecure-grid {
+.BioInfyno-grid {
     display: grid;
     grid-template-columns: 1.1fr 0.9fr;
     gap: 3.5rem;
     align-items: center;
 }
 
-.biosecure-intro-title {
+.BioInfyno-intro-title {
     font-size: clamp(2rem, 3.5vw, 3rem);
     margin-bottom: 1.25rem;
     line-height: 1.2;
 }
 
-.biosecure-intro-text {
+.BioInfyno-intro-text {
     color: var(--color-text-muted);
     font-size: 1.05rem;
     line-height: 1.7;
     margin-bottom: 2rem;
 }
 
-.biosecure-benefits-list {
+.BioInfyno-benefits-list {
     display: flex;
     flex-direction: column;
     gap: 0.85rem;
     margin-bottom: 2rem;
 }
 
-.biosecure-benefits-list li {
+.BioInfyno-benefits-list li {
     display: flex;
     align-items: flex-start;
     gap: 0.85rem;
@@ -1242,13 +1302,13 @@ button {
     color: var(--color-text-body);
 }
 
-.biosecure-benefits-list li i {
+.BioInfyno-benefits-list li i {
     color: var(--color-gold-primary);
     font-size: 1.1rem;
     margin-top: 0.15rem;
 }
 
-.biosecure-mini-stats {
+.BioInfyno-mini-stats {
     display: flex;
     gap: 2rem;
     margin-bottom: 2.5rem;
@@ -1257,49 +1317,49 @@ button {
     border-bottom: 1px solid rgba(212, 175, 55, 0.15);
 }
 
-.biosecure-mini-stat-val {
+.BioInfyno-mini-stat-val {
     font-family: var(--font-heading);
     font-size: 1.6rem;
     font-weight: 800;
     color: var(--color-gold-light);
 }
 
-.biosecure-mini-stat-lbl {
+.BioInfyno-mini-stat-lbl {
     font-size: 0.78rem;
     color: var(--color-text-muted);
     text-transform: uppercase;
     letter-spacing: 0.05em;
 }
 
-.biosecure-actions {
+.BioInfyno-actions {
     display: flex;
     gap: 1rem;
     flex-wrap: wrap;
 }
 
-.biosecure-cards-grid {
+.BioInfyno-cards-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 1.25rem;
 }
 
-.biosecure-feature-card {
+.BioInfyno-feature-card {
     padding: 1.5rem;
     text-align: left;
 }
 
-.biosecure-feature-icon {
+.BioInfyno-feature-icon {
     font-size: 1.5rem;
     color: var(--color-gold-primary);
     margin-bottom: 1rem;
 }
 
-.biosecure-feature-title {
+.BioInfyno-feature-title {
     font-size: 1.1rem;
     margin-bottom: 0.5rem;
 }
 
-.biosecure-feature-desc {
+.BioInfyno-feature-desc {
     font-size: 0.88rem;
     color: var(--color-text-muted);
     line-height: 1.5;
@@ -1558,16 +1618,16 @@ button {
 }
 
 /* --------------------------------------------------------------------------
-   16. BIOSECURE PRODUCT PAGE STYLES
+   16. BioInfyno PRODUCT PAGE STYLES
    -------------------------------------------------------------------------- */
-.biosecure-stats-hero {
+.BioInfyno-stats-hero {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 1.5rem;
     margin: 3rem 0;
 }
 
-.biosecure-stat-box {
+.BioInfyno-stat-box {
     background: rgba(12, 12, 16, 0.7);
     border: 1px solid var(--color-gold-border);
     border-radius: var(--radius-md);
@@ -1575,7 +1635,7 @@ button {
     text-align: center;
 }
 
-.biosecure-stat-val {
+.BioInfyno-stat-val {
     font-family: var(--font-heading);
     font-size: 2.5rem;
     font-weight: 800;
@@ -1584,14 +1644,14 @@ button {
     margin-bottom: 0.5rem;
 }
 
-.biosecure-stat-lbl {
+.BioInfyno-stat-lbl {
     font-size: 0.82rem;
     color: var(--color-text-muted);
     text-transform: uppercase;
     letter-spacing: 0.1em;
 }
 
-.biosecure-grid-6 {
+.BioInfyno-grid-6 {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 2rem;
@@ -1973,9 +2033,9 @@ textarea.form-control {
 }
 
 /* ==========================================================================
-   SECTION 3: OUR FLAGSHIP PRODUCT (BIOSECURE ERP SHOWCASE)
+   SECTION 3: OUR FLAGSHIP PRODUCT (BioInfyno ERP SHOWCASE)
    ========================================================================== */
-.biosecure-flagship-section {
+.BioInfyno-flagship-section {
     padding: 5rem 0;
     position: relative;
     z-index: 1;
@@ -2302,9 +2362,9 @@ textarea.form-control {
 }
 
 /* ==========================================================================
-   BIOSECURE PAGE ENHANCED STYLES
+   BioInfyno PAGE ENHANCED STYLES
    ========================================================================== */
-.biosecure-hero-showcase {
+.BioInfyno-hero-showcase {
     position: relative;
     max-width: 850px;
     margin: 3.5rem auto 2.5rem;
@@ -2316,7 +2376,7 @@ textarea.form-control {
     text-align: center;
 }
 
-.biosecure-device-img {
+.BioInfyno-device-img {
     width: 100%;
     max-width: 480px;
     height: auto;
@@ -2327,18 +2387,18 @@ textarea.form-control {
     transition: transform 0.4s ease;
 }
 
-.biosecure-hero-showcase:hover .biosecure-device-img {
+.BioInfyno-hero-showcase:hover .BioInfyno-device-img {
     transform: translateY(-5px) scale(1.02);
 }
 
-.biosecure-hero-badges {
+.BioInfyno-hero-badges {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
     gap: 0.75rem;
 }
 
-.biosecure-hero-badge-tag {
+.BioInfyno-hero-badge-tag {
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
@@ -2529,7 +2589,7 @@ textarea.form-control {
     background: rgba(212, 175, 55, 0.08);
 }
 
-.biosecure-grid-4 {
+.BioInfyno-grid-4 {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 1.5rem;
@@ -3067,6 +3127,7 @@ textarea.form-control {
     transform: rotate(45deg);
     color: var(--color-gold-light);
 }
+
 
 
 

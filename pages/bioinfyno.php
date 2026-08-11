@@ -1,26 +1,26 @@
-<?php
+﻿<?php
 /**
- * INFYNOSPARK TECHNOLOGIES - BioSecure Flagship Product Page
+ * INFYNOSPARK TECHNOLOGIES - BioInfyno Flagship Product Page
  */
 require_once __DIR__ . '/../includes/config.php';
 
-$page_title = "BioSecure — World's First Self-Claiming Biometric ERP Ecosystem";
-$page_description = "BioSecure by INFYNOSPARK TECHNOLOGIES delivers encrypted biometric authentication, automated workforce attendance, and real-time self-claiming ERP software.";
-$current_page = "biosecure";
+$page_title = "BioInfyno — World's First Self-Claiming Biometric ERP Ecosystem";
+$page_description = "BioInfyno by INFYNOSPARK TECHNOLOGIES delivers encrypted biometric authentication, automated workforce attendance, and real-time self-claiming ERP software.";
+$current_page = "BioInfyno";
 
 include __DIR__ . '/../includes/header.php';
 include __DIR__ . '/../includes/navbar.php';
 ?>
 
 <main class="main-content">
-    <!-- 1. BIOSECURE HERO SECTION -->
+    <!-- 1. BioInfyno HERO SECTION -->
     <section class="page-header-section" style="padding: 5rem 0 3.5rem; text-align: center; position: relative; background: radial-gradient(circle at 50% 20%, rgba(212, 175, 55, 0.1) 0%, transparent 75%);">
         <div class="container">
             <div class="section-badge">
                 <i class="fa-solid fa-shield-halved"></i> WORLD'S FIRST SELF-CLAIMING BIOMETRIC ERP ECOSYSTEM
             </div>
             <h1 class="section-title" style="font-size: clamp(2.5rem, 5vw, 4.2rem); margin-top: 0.5rem;">
-                BioSecure
+                BioInfyno
             </h1>
             <p class="gold-text-gradient" style="font-family: var(--font-heading); font-size: clamp(1.2rem, 2.5vw, 1.8rem); font-weight: 700; margin-bottom: 1.25rem;">
                 World's First Self-Claiming Biometric ERP Ecosystem
@@ -30,7 +30,7 @@ include __DIR__ . '/../includes/navbar.php';
             </p>
 
             <div style="display: flex; gap: 1.25rem; justify-content: center; flex-wrap: wrap; margin-bottom: 3rem;">
-                <a href="<?php echo url('pages/contact.php?product=biosecure&action=demo'); ?>" class="btn btn-gold">
+                <a href="<?php echo url('pages/contact.php?product=BioInfyno&action=demo'); ?>" class="btn btn-gold">
                     <span>Request Demo</span>
                     <i class="fa-solid fa-arrow-right"></i>
                 </a>
@@ -40,47 +40,47 @@ include __DIR__ . '/../includes/navbar.php';
                 </a>
             </div>
 
-            <!-- Large Centered BioSecure Device Showcase -->
-            <div class="biosecure-hero-showcase">
-                <img src="<?php echo asset('images/biosecure-device.png'); ?>" alt="BioSecure Enterprise Biometric Kiosk Hardware" class="biosecure-device-img">
-                <div class="biosecure-hero-badges">
-                    <span class="biosecure-hero-badge-tag"><i class="fa-solid fa-face-smile"></i> 3D Facial Liveness</span>
-                    <span class="biosecure-hero-badge-tag"><i class="fa-solid fa-bolt"></i> Sub-200ms Matching</span>
-                    <span class="biosecure-hero-badge-tag"><i class="fa-solid fa-lock"></i> AES-256 Hashing</span>
-                    <span class="biosecure-hero-badge-tag"><i class="fa-solid fa-qrcode"></i> Self-Claiming QR</span>
+            <!-- Large Centered BioInfyno Device Showcase -->
+            <div class="BioInfyno-hero-showcase">
+                <img src="<?php echo asset('images/BioInfyno-device.png'); ?>" alt="BioInfyno Enterprise Biometric Kiosk Hardware" class="BioInfyno-device-img">
+                <div class="BioInfyno-hero-badges">
+                    <span class="BioInfyno-hero-badge-tag"><i class="fa-solid fa-face-smile"></i> 3D Facial Liveness</span>
+                    <span class="BioInfyno-hero-badge-tag"><i class="fa-solid fa-bolt"></i> Sub-200ms Matching</span>
+                    <span class="BioInfyno-hero-badge-tag"><i class="fa-solid fa-lock"></i> AES-256 Hashing</span>
+                    <span class="BioInfyno-hero-badge-tag"><i class="fa-solid fa-qrcode"></i> Self-Claiming QR</span>
                 </div>
             </div>
 
             <!-- 4 Metric Cards Underneath -->
-            <div class="biosecure-stats-hero" style="margin-top: 3.5rem;">
-                <div class="biosecure-stat-box glass-card">
-                    <div class="biosecure-stat-val">10M+</div>
-                    <div class="biosecure-stat-lbl">Biometric Scans</div>
+            <div class="BioInfyno-stats-hero" style="margin-top: 3.5rem;">
+                <div class="BioInfyno-stat-box glass-card">
+                    <div class="BioInfyno-stat-val">10M+</div>
+                    <div class="BioInfyno-stat-lbl">Biometric Scans</div>
                 </div>
-                <div class="biosecure-stat-box glass-card">
-                    <div class="biosecure-stat-val">99.97%</div>
-                    <div class="biosecure-stat-lbl">Recognition Accuracy</div>
+                <div class="BioInfyno-stat-box glass-card">
+                    <div class="BioInfyno-stat-val">99.97%</div>
+                    <div class="BioInfyno-stat-lbl">Recognition Accuracy</div>
                 </div>
-                <div class="biosecure-stat-box glass-card">
-                    <div class="biosecure-stat-val">1000+</div>
-                    <div class="biosecure-stat-lbl">Deployments</div>
+                <div class="BioInfyno-stat-box glass-card">
+                    <div class="BioInfyno-stat-val">1000+</div>
+                    <div class="BioInfyno-stat-lbl">Deployments</div>
                 </div>
-                <div class="biosecure-stat-box glass-card">
-                    <div class="biosecure-stat-val">0</div>
-                    <div class="biosecure-stat-lbl">Manual Data Entry</div>
+                <div class="BioInfyno-stat-box glass-card">
+                    <div class="BioInfyno-stat-val">0</div>
+                    <div class="BioInfyno-stat-lbl">Manual Data Entry</div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 2. WHY BIOSECURE WINS SECTION -->
-    <section class="biosecure-benefits-overview" style="padding: 5rem 0;" id="why-biosecure">
+    <!-- 2. WHY BioInfyno WINS SECTION -->
+    <section class="BioInfyno-benefits-overview" style="padding: 5rem 0;" id="why-BioInfyno">
         <div class="container">
             <div class="section-header">
                 <div class="section-badge">Competitive Advantage</div>
-                <h2 class="section-title">Why BioSecure <span class="gold-text-gradient">Wins</span></h2>
+                <h2 class="section-title">Why BioInfyno <span class="gold-text-gradient">Wins</span></h2>
                 <p class="section-description">
-                    Comparing legacy authentication methods against BioSecure's self-claiming biometric ecosystem.
+                    Comparing legacy authentication methods against BioInfyno's self-claiming biometric ecosystem.
                 </p>
             </div>
 
@@ -119,7 +119,7 @@ include __DIR__ . '/../includes/navbar.php';
                     </ul>
                 </div>
 
-                <!-- Card 3: BioSecure (WINNER) -->
+                <!-- Card 3: BioInfyno (WINNER) -->
                 <div class="why-card glass-card" style="display: flex; flex-direction: column; border-color: var(--color-gold-primary); background: rgba(212, 175, 55, 0.05); box-shadow: 0 0 30px rgba(212, 175, 55, 0.2); position: relative;">
                     <div style="position: absolute; top: 1rem; right: 1rem; padding: 0.2rem 0.65rem; background: var(--color-gold-primary); color: #000; font-size: 0.7rem; font-weight: 800; border-radius: var(--radius-full); text-transform: uppercase;">
                         WINNER
@@ -127,7 +127,7 @@ include __DIR__ . '/../includes/navbar.php';
                     <div class="why-icon">
                         <i class="fa-solid fa-shield-halved"></i>
                     </div>
-                    <h3 class="service-title" style="color: var(--color-gold-light);">BioSecure Ecosystem</h3>
+                    <h3 class="service-title" style="color: var(--color-gold-light);">BioInfyno Ecosystem</h3>
                     <p class="service-description">
                         World's first self-claiming biometric ERP with anti-spoofing 3D liveness, sub-second matching, and zero manual admin setup.
                     </p>
@@ -161,7 +161,7 @@ include __DIR__ . '/../includes/navbar.php';
                         <div class="testimonial-stars">★★★★★</div>
                     </div>
                     <p class="testimonial-text">
-                        "BioSecure transformed campus attendance across 3,500 students. The self-claiming onboarding eliminated administrative registration queues completely."
+                        "BioInfyno transformed campus attendance across 3,500 students. The self-claiming onboarding eliminated administrative registration queues completely."
                     </p>
                     <div class="testimonial-author">
                         <div class="author-avatar">R</div>
@@ -179,7 +179,7 @@ include __DIR__ . '/../includes/navbar.php';
                         <div class="testimonial-stars">★★★★★</div>
                     </div>
                     <p class="testimonial-text">
-                        "Managing 45 retail stores used to mean rampant buddy punching. BioSecure reduced payroll leakage by 98% in the very first month."
+                        "Managing 45 retail stores used to mean rampant buddy punching. BioInfyno reduced payroll leakage by 98% in the very first month."
                     </p>
                     <div class="testimonial-author">
                         <div class="author-avatar">A</div>
@@ -222,7 +222,7 @@ include __DIR__ . '/../includes/navbar.php';
                 </p>
             </div>
 
-            <div class="biosecure-grid-6">
+            <div class="BioInfyno-grid-6">
                 <!-- Step 1 -->
                 <div class="glass-card" style="padding: 2rem; position: relative;">
                     <div style="font-family: var(--font-heading); font-size: 0.8rem; font-weight: 800; color: var(--color-gold-primary); margin-bottom: 0.75rem;">STEP 01</div>
@@ -239,7 +239,7 @@ include __DIR__ . '/../includes/navbar.php';
                     <i class="fa-solid fa-qrcode" style="font-size: 2.2rem; color: var(--color-gold-primary); margin-bottom: 1rem;"></i>
                     <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--color-text-white);">Scan Device QR Sticker</h3>
                     <p style="color: var(--color-text-muted); font-size: 0.9rem; line-height: 1.6;">
-                        User scans the secure QR sticker displayed on the BioSecure hardware unit.
+                        User scans the secure QR sticker displayed on the BioInfyno hardware unit.
                     </p>
                 </div>
 
@@ -293,11 +293,11 @@ include __DIR__ . '/../includes/navbar.php';
                 <div class="section-badge">Modular Applications</div>
                 <h2 class="section-title">ERP <span class="gold-text-gradient">Ecosystem</span></h2>
                 <p class="section-description">
-                    BioSecure powers specialized, industry-tailored enterprise resource platforms.
+                    BioInfyno powers specialized, industry-tailored enterprise resource platforms.
                 </p>
             </div>
 
-            <div class="biosecure-grid-4">
+            <div class="BioInfyno-grid-4">
                 <!-- 1. School ERP -->
                 <div class="glass-card" style="padding: 1.75rem 1.5rem; display: flex; flex-direction: column;">
                     <i class="fa-solid fa-graduation-cap" style="font-size: 2rem; color: var(--color-gold-primary); margin-bottom: 1rem;"></i>
@@ -392,7 +392,7 @@ include __DIR__ . '/../includes/navbar.php';
                 </p>
             </div>
 
-            <div class="biosecure-grid-4">
+            <div class="BioInfyno-grid-4">
                 <div class="glass-card" style="padding: 1.75rem 1.5rem;">
                     <i class="fa-solid fa-display" style="font-size: 2rem; color: var(--color-gold-primary); margin-bottom: 1rem;"></i>
                     <h3 style="font-size: 1.15rem; margin-bottom: 0.5rem; color: var(--color-text-white);">Self-Claiming AI Kiosk</h3>
@@ -596,7 +596,7 @@ include __DIR__ . '/../includes/navbar.php';
                     Partner &amp; <span class="gold-text-gradient">Reseller Program</span>
                 </h2>
                 <p style="color: var(--color-text-muted); font-size: 1.1rem; max-width: 750px; margin: 0 auto 2.5rem; line-height: 1.7;">
-                    Expand your IT agency or hardware distribution business by offering BioSecure biometric hardware units and recurring ERP SaaS solutions to your local client network.
+                    Expand your IT agency or hardware distribution business by offering BioInfyno biometric hardware units and recurring ERP SaaS solutions to your local client network.
                 </p>
 
                 <div class="partner-benefits-grid">
@@ -637,7 +637,7 @@ include __DIR__ . '/../includes/navbar.php';
                 <div class="section-badge">Got Questions?</div>
                 <h2 class="section-title">Frequently Asked <span class="gold-text-gradient">Questions</span></h2>
                 <p class="section-description">
-                    Everything you need to know about BioSecure hardware, self-claiming onboarding, and ERP integration.
+                    Everything you need to know about BioInfyno hardware, self-claiming onboarding, and ERP integration.
                 </p>
             </div>
 
@@ -650,7 +650,7 @@ include __DIR__ . '/../includes/navbar.php';
                     </div>
                     <div class="faq-accordion-body">
                         <p class="faq-answer">
-                            Users simply scan the QR code on the BioSecure device using their mobile phone, enter their verification code, and capture their biometrics. The account is self-claimed and synced instantly to the ERP without administrative intervention.
+                            Users simply scan the QR code on the BioInfyno device using their mobile phone, enter their verification code, and capture their biometrics. The account is self-claimed and synced instantly to the ERP without administrative intervention.
                         </p>
                     </div>
                 </div>
@@ -663,7 +663,7 @@ include __DIR__ . '/../includes/navbar.php';
                     </div>
                     <div class="faq-accordion-body">
                         <p class="faq-answer">
-                            BioSecure hardware features an offline encryption vault. All biometric verifications continue locally at sub-200ms speed, and automatically sync to the master cloud database once connectivity is restored.
+                            BioInfyno hardware features an offline encryption vault. All biometric verifications continue locally at sub-200ms speed, and automatically sync to the master cloud database once connectivity is restored.
                         </p>
                     </div>
                 </div>
@@ -676,7 +676,7 @@ include __DIR__ . '/../includes/navbar.php';
                     </div>
                     <div class="faq-accordion-body">
                         <p class="faq-answer">
-                            No. BioSecure utilizes dual IR-depth cameras and 3D liveness detection that analyzes depth maps, micro-reflections, and infrared radiation, completely preventing photo, screen, or 3D mask spoofing.
+                            No. BioInfyno utilizes dual IR-depth cameras and 3D liveness detection that analyzes depth maps, micro-reflections, and infrared radiation, completely preventing photo, screen, or 3D mask spoofing.
                         </p>
                     </div>
                 </div>
@@ -697,12 +697,12 @@ include __DIR__ . '/../includes/navbar.php';
                 <!-- Q5 -->
                 <div class="faq-accordion-card">
                     <div class="faq-accordion-header">
-                        <h3 class="faq-question">Can BioSecure integrate with our existing HRMS or ERP?</h3>
+                        <h3 class="faq-question">Can BioInfyno integrate with our existing HRMS or ERP?</h3>
                         <i class="fa-solid fa-chevron-down faq-icon"></i>
                     </div>
                     <div class="faq-accordion-body">
                         <p class="faq-answer">
-                            Absolutely. BioSecure provides robust RESTful APIs and real-time Webhooks to seamlessly synchronize attendance, shift rosters, and payroll logs with any third-party HRMS or ERP system.
+                            Absolutely. BioInfyno provides robust RESTful APIs and real-time Webhooks to seamlessly synchronize attendance, shift rosters, and payroll logs with any third-party HRMS or ERP system.
                         </p>
                     </div>
                 </div>
@@ -715,7 +715,7 @@ include __DIR__ . '/../includes/navbar.php';
                     </div>
                     <div class="faq-accordion-body">
                         <p class="faq-answer">
-                            Every BioSecure hardware unit comes with a 1-year hardware replacement warranty, 24/7 dedicated technical support, and automatic over-the-air firmware updates.
+                            Every BioInfyno hardware unit comes with a 1-year hardware replacement warranty, 24/7 dedicated technical support, and automatic over-the-air firmware updates.
                         </p>
                     </div>
                 </div>
@@ -732,7 +732,7 @@ include __DIR__ . '/../includes/navbar.php';
                     Contact our security engineers today to request a live demonstration or explore our full biometric ERP platform.
                 </p>
                 <div style="display: flex; gap: 1.25rem; justify-content: center; flex-wrap: wrap;">
-                    <a href="<?php echo url('pages/contact.php?product=biosecure&action=demo'); ?>" class="btn btn-gold">
+                    <a href="<?php echo url('pages/contact.php?product=BioInfyno&action=demo'); ?>" class="btn btn-gold">
                         <span>Request Demo</span>
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -769,3 +769,4 @@ document.addEventListener('DOMContentLoaded', function() {
 <?php
 include __DIR__ . '/../includes/footer.php';
 ?>
+

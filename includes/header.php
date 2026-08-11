@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 if (!defined('INFYNOSPARK_INIT')) {
     require_once __DIR__ . '/config.php';
 }
@@ -13,7 +13,7 @@ if (!defined('INFYNOSPARK_INIT')) {
     <!-- Title & SEO Meta Tags -->
     <title><?php echo isset($page_title) ? htmlspecialchars($page_title) . ' | ' . COMPANY_NAME : COMPANY_NAME . ' — Enterprise Technology & AI Solutions'; ?></title>
     <meta name="description" content="<?php echo isset($page_description) ? htmlspecialchars($page_description) : 'INFYNOSPARK TECHNOLOGIES delivers enterprise-grade web platforms, scalable mobile applications, AI-driven data intelligence, and managed IT solutions.'; ?>">
-    <meta name="keywords" content="INFYNOSPARK, Enterprise Software, Web Development, Mobile Apps, AI Data Science, Business Intelligence, Managed IT Services, BioSecure">
+    <meta name="keywords" content="INFYNOSPARK, Enterprise Software, Web Development, Mobile Apps, AI Data Science, Business Intelligence, Managed IT Services, BioInfyno">
     <meta name="author" content="INFYNOSPARK TECHNOLOGIES">
     
     <!-- Open Graph / Social Media -->
@@ -43,3 +43,6 @@ if (!defined('INFYNOSPARK_INIT')) {
 </head>
 
 <body>
+
+
+

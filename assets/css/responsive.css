@@ -1,4 +1,4 @@
-/* ==========================================================================
+﻿/* ==========================================================================
    INFYNOSPARK TECHNOLOGIES - RESPONSIVE STYLESHEET
    Comprehensive Media Queries for 320px, 375px, 480px, 768px, 1024px, 1440px+
    ========================================================================== */
@@ -73,7 +73,7 @@
         gap: 1.5rem;
     }
 
-    .biosecure-grid {
+    .BioInfyno-grid {
         grid-template-columns: 1fr;
         gap: 2.5rem;
     }
@@ -166,20 +166,20 @@
         grid-template-columns: 1fr;
     }
 
-    .biosecure-cards-grid {
+    .BioInfyno-cards-grid {
         grid-template-columns: 1fr;
     }
 
-    .biosecure-mini-stats {
+    .BioInfyno-mini-stats {
         flex-wrap: wrap;
         gap: 1.25rem;
     }
 
-    .biosecure-actions {
+    .BioInfyno-actions {
         flex-direction: column;
     }
 
-    .biosecure-actions .btn {
+    .BioInfyno-actions .btn {
         width: 100%;
     }
 
@@ -241,13 +241,13 @@
         grid-template-columns: 1fr;
     }
 
-    .biosecure-stats-hero {
+    .BioInfyno-stats-hero {
         grid-template-columns: 1fr;
         gap: 1rem;
     }
 
-    .biosecure-grid-6,
-    .biosecure-grid-4,
+    .BioInfyno-grid-6,
+    .BioInfyno-grid-4,
     .why-grid,
     .security-specs-grid,
     .industries-grid,
@@ -358,7 +358,7 @@
     /* Reduced Mobile Section Spacing & Headers */
     section,
     .page-header-section,
-    .biosecure-benefits-overview,
+    .BioInfyno-benefits-overview,
     .testimonials-section,
     .how-it-works-section,
     .erp-ecosystem-section,
@@ -366,7 +366,7 @@
     .security-specs-section,
     .business-plans-section,
     .city-services-section,
-    .biosecure-flagship-section,
+    .BioInfyno-flagship-section,
     .market-trends-section,
     .services-overview-section,
     .contact-section,
@@ -393,7 +393,7 @@
     .glass-card,
     .service-card,
     .why-card,
-    .biosecure-stat-box,
+    .BioInfyno-stat-box,
     .testimonial-card,
     .business-plan-card,
     .city-card,
@@ -404,7 +404,7 @@
     .contact-info-card,
     .blog-card,
     .blog-post-card,
-    .biosecure-feature-card,
+    .BioInfyno-feature-card,
     .category-card {
         padding: 18px 16px !important;
         border-radius: 14px !important;
@@ -421,7 +421,7 @@
     /* Compact Icon Areas */
     .service-icon-box,
     .why-icon,
-    .biosecure-feature-icon,
+    .BioInfyno-feature-icon,
     .mission-icon,
     .metric-icon {
         width: 40px !important;
@@ -443,10 +443,10 @@
     }
 
     /* Single Column Stacking Grids */
-    .biosecure-grid-6,
-    .biosecure-grid-4,
+    .BioInfyno-grid-6,
+    .BioInfyno-grid-4,
     .why-grid,
-    .biosecure-stats-hero,
+    .BioInfyno-stats-hero,
     .security-specs-grid,
     .industries-grid,
     .testimonial-grid,
@@ -483,7 +483,7 @@
         font-size: 0.75rem !important;
     }
 
-    /* Why BioSecure Feature Cards */
+    /* Why BioInfyno Feature Cards */
     .why-card .service-title {
         font-size: 1.08rem !important;
         margin-bottom: 0.4rem !important;
@@ -560,30 +560,30 @@
     }
 
     .hero-actions,
-    .biosecure-actions {
+    .BioInfyno-actions {
         width: 100% !important;
         gap: 0.75rem !important;
     }
 
     .hero-actions .btn,
-    .biosecure-actions .btn {
+    .BioInfyno-actions .btn {
         width: 100% !important;
     }
 
-    /* BioSecure Hero Showcase Hardware Image & Badges */
-    .biosecure-hero-showcase {
+    /* BioInfyno Hero Showcase Hardware Image & Badges */
+    .BioInfyno-hero-showcase {
         margin-top: 1.5rem !important;
         margin-bottom: 1.5rem !important;
         width: 100% !important;
     }
 
-    .biosecure-device-img {
+    .BioInfyno-device-img {
         max-width: 100% !important;
         height: auto !important;
         border-radius: 12px !important;
     }
 
-    .biosecure-hero-badges {
+    .BioInfyno-hero-badges {
         display: flex !important;
         flex-wrap: wrap !important;
         gap: 0.45rem !important;
@@ -591,7 +591,7 @@
         margin-top: 1rem !important;
     }
 
-    .biosecure-hero-badge-tag {
+    .BioInfyno-hero-badge-tag {
         font-size: 0.72rem !important;
         padding: 0.35rem 0.65rem !important;
     }
@@ -648,7 +648,7 @@
     .glass-card,
     .service-card,
     .why-card,
-    .biosecure-stat-box,
+    .BioInfyno-stat-box,
     .testimonial-card,
     .business-plan-card,
     .city-card,
@@ -695,4 +695,5 @@
         scroll-behavior: auto !important;
     }
 }
+
 
