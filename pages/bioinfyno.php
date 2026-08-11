@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * INFYNOSPARK TECHNOLOGIES - BioInfyno Flagship Product Page
  */
@@ -143,7 +143,7 @@ include __DIR__ . '/../includes/navbar.php';
     </section>
 
     <!-- 3. WHAT OUR CUSTOMERS SAY SECTION -->
-    <section class="testimonials-section" style="padding: 5rem 0; background: rgba(8, 8, 12, 0.5); border-top: 1px solid rgba(212, 175, 55, 0.1); border-bottom: 1px solid rgba(212, 175, 55, 0.1);">
+    <section class="testimonials-section" style="padding: 5rem 0; border-top: 1px solid rgba(212, 175, 55, 0.1); border-bottom: 1px solid rgba(212, 175, 55, 0.1);">
         <div class="container">
             <div class="section-header">
                 <div class="section-badge">Client Testimonials</div>
@@ -287,7 +287,7 @@ include __DIR__ . '/../includes/navbar.php';
     </section>
 
     <!-- 5. ERP ECOSYSTEM SECTION -->
-    <section class="erp-ecosystem-section" style="padding: 5rem 0; background: rgba(8, 8, 12, 0.5); border-top: 1px solid rgba(212, 175, 55, 0.1); border-bottom: 1px solid rgba(212, 175, 55, 0.1);" id="erp-ecosystem">
+    <section class="erp-ecosystem-section" style="padding: 5rem 0; border-top: 1px solid rgba(212, 175, 55, 0.1); border-bottom: 1px solid rgba(212, 175, 55, 0.1);" id="erp-ecosystem">
         <div class="container">
             <div class="section-header">
                 <div class="section-badge">Modular Applications</div>
@@ -461,7 +461,7 @@ include __DIR__ . '/../includes/navbar.php';
     </section>
 
     <!-- 7. SECURITY SPECIFICATIONS SECTION -->
-    <section class="security-specs-section" style="padding: 5rem 0; background: rgba(8, 8, 12, 0.5); border-top: 1px solid rgba(212, 175, 55, 0.1); border-bottom: 1px solid rgba(212, 175, 55, 0.1);" id="security-specs">
+    <section class="security-specs-section" style="padding: 5rem 0; border-top: 1px solid rgba(212, 175, 55, 0.1); border-bottom: 1px solid rgba(212, 175, 55, 0.1);" id="security-specs">
         <div class="container">
             <div class="section-header">
                 <div class="section-badge">Bank-Grade Compliance</div>
@@ -631,7 +631,7 @@ include __DIR__ . '/../includes/navbar.php';
     </section>
 
     <!-- 10. FAQ SECTION -->
-    <section class="faq-section" style="padding: 5rem 0; background: rgba(8, 8, 12, 0.5); border-top: 1px solid rgba(212, 175, 55, 0.1); border-bottom: 1px solid rgba(212, 175, 55, 0.1);" id="faq">
+    <section class="faq-section" style="padding: 5rem 0; border-top: 1px solid rgba(212, 175, 55, 0.1); border-bottom: 1px solid rgba(212, 175, 55, 0.1);" id="faq">
         <div class="container">
             <div class="section-header">
                 <div class="section-badge">Got Questions?</div>

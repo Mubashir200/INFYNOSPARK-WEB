@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 if (!defined('INFYNOSPARK_INIT')) {
     require_once __DIR__ . '/config.php';
 }
@@ -39,8 +39,12 @@ $current_page = $current_page ?? 'home';
             </ul>
         </nav>
 
-        <!-- Desktop Contact CTA -->
+        <!-- Desktop Contact CTA & Theme Toggle -->
         <div class="header-cta-group">
+            <button type="button" class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle Theme" title="Toggle Light / Dark Mode">
+                <i class="fa-solid fa-sun theme-icon-sun"></i>
+                <i class="fa-solid fa-moon theme-icon-moon"></i>
+            </button>
             <a href="<?php echo url('pages/contact.php'); ?>" class="btn btn-gold btn-sm nav-cta">
                 <span>Contact Us</span>
                 <i class="fa-solid fa-arrow-right"></i>
@@ -62,14 +66,20 @@ $current_page = $current_page ?? 'home';
     <div class="drawer-header">
         <a href="<?php echo url('index.php'); ?>" class="brand-logo drawer-logo">
             <img src="<?php echo asset('images/logo.png'); ?>" alt="INFYNOSPARK Logo" class="logo-img">
-            <div class="logo-text-group">
+            <div class="logo-text-group drawer-logo-text">
                 <span class="logo-title"><span class="logo-title-infyno">INFYNO</span><span class="logo-title-spark">SPARK</span></span>
                 <span class="logo-subtitle">TECHNOLOGIES</span>
             </div>
         </a>
-        <button type="button" class="drawer-close-btn" id="drawer-close-btn" aria-label="Close Menu">
-            <i class="fa-solid fa-xmark"></i>
-        </button>
+        <div class="drawer-header-actions">
+            <button type="button" class="theme-toggle-btn drawer-theme-btn" id="drawer-theme-toggle-btn" aria-label="Toggle Theme">
+                <i class="fa-solid fa-sun theme-icon-sun"></i>
+                <i class="fa-solid fa-moon theme-icon-moon"></i>
+            </button>
+            <button type="button" class="drawer-close-btn" id="drawer-close-btn" aria-label="Close Menu">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
     </div>
 
     <div class="drawer-body">

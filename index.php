@@ -37,7 +37,8 @@ include __DIR__ . '/includes/navbar.php';
         <div class="hero-bg-glow"></div>
         <div class="hero-grid-pattern"></div>
         <div class="hero-horizon-banner" aria-hidden="true">
-            <img src="<?php echo asset('images/hero-horizon-bg.png'); ?>" alt="" class="horizon-art-img">
+            <img src="<?php echo asset('images/hero-horizon-bg.png'); ?>" alt="" class="horizon-art-img horizon-art-dark">
+            <img src="<?php echo asset('images/hero-horizon-light-bg.png'); ?>" alt="" class="horizon-art-img horizon-art-light">
         </div>
         <canvas id="hero-waves-canvas" class="hero-waves-canvas" aria-hidden="true"></canvas>
 

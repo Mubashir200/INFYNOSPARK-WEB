@@ -1,4 +1,4 @@
-﻿/* ==========================================================================
+/* ==========================================================================
    INFYNOSPARK TECHNOLOGIES - RESPONSIVE STYLESHEET
    Comprehensive Media Queries for 320px, 375px, 480px, 768px, 1024px, 1440px+
    ========================================================================== */
@@ -251,9 +251,11 @@
     .why-grid,
     .security-specs-grid,
     .industries-grid,
-    .partner-benefits-grid {
-        grid-template-columns: 1fr;
-        gap: 1.25rem;
+    .partner-benefits-grid,
+    .faq-grid,
+    .products-grid {
+        grid-template-columns: 1fr !important;
+        gap: 1.25rem !important;
     }
 
     .blog-layout-container {
@@ -461,7 +463,9 @@
     .blog-detail-nav,
     .related-articles-grid,
     .article-prev-next-nav,
-    .service-metrics-grid {
+    .service-metrics-grid,
+    .faq-grid,
+    .products-grid {
         grid-template-columns: 1fr !important;
         gap: 14px !important;
     }

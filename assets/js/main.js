@@ -3,6 +3,27 @@
  */
 
 document.addEventListener('DOMContentLoaded', () => {
+    // ==========================================================================
+    // Theme Toggle Functionality (Dark / Light Mode)
+    // ==========================================================================
+    const themeToggleBtn = document.getElementById('theme-toggle-btn');
+    const drawerThemeToggleBtn = document.getElementById('drawer-theme-toggle-btn');
+
+    const toggleTheme = () => {
+        const currentTheme = document.documentElement.getAttribute('data-theme') || 'dark';
+        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+        
+        document.documentElement.setAttribute('data-theme', newTheme);
+        localStorage.setItem('infynospark_theme', newTheme);
+    };
+
+    if (themeToggleBtn) {
+        themeToggleBtn.addEventListener('click', toggleTheme);
+    }
+    if (drawerThemeToggleBtn) {
+        drawerThemeToggleBtn.addEventListener('click', toggleTheme);
+    }
+
     // Smooth Scrolling for internal anchor links
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function(e) {

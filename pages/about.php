@@ -57,7 +57,7 @@ include __DIR__ . '/../includes/navbar.php';
     </section>
 
     <!-- Our Approach Section (Section 9) -->
-    <section class="approach-section" id="our-approach" style="background: rgba(8, 8, 12, 0.6); border-top: 1px solid rgba(212, 175, 55, 0.1); border-bottom: 1px solid rgba(212, 175, 55, 0.1);">
+    <section class="approach-section" id="our-approach" style="padding: 5rem 0; border-top: 1px solid rgba(212, 175, 55, 0.1); border-bottom: 1px solid rgba(212, 175, 55, 0.1);">
         <div class="container">
             <div class="section-header">
                 <div class="section-badge">Proven Methodology</div>
