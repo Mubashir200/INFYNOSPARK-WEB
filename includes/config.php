@@ -13,7 +13,7 @@ if (!defined('INFYNOSPARK_INIT')) {
 define('COMPANY_NAME', 'INFYNOSPARK TECHNOLOGIES');
 define('COMPANY_TAGLINE', 'Empowering Businesses With Intelligent Technology');
 define('COMPANY_EMAIL', 'contact@infynospark.com');
-define('COMPANY_PHONE', '+91-7743989463');
+define('COMPANY_PHONE', '+91 76667 62800');
 
 // Base URL calculation - Handles XAMPP subdirectories and production domains dynamically
 $protocol = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off' || ($_SERVER['SERVER_PORT'] ?? 80) == 443) ? "https://" : "http://";

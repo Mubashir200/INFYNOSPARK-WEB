@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * INFYNOSPARK TECHNOLOGIES - Contact Us & Project Inquiry Page
  */
@@ -119,7 +119,7 @@ include __DIR__ . '/../includes/navbar.php';
                             <div>
                                 <h3 class="contact-info-title" style="font-family: var(--font-heading); font-size: 1.15rem; color: var(--color-text-white); margin-bottom: 0.35rem;">Call Us</h3>
                                 <div class="contact-info-text" style="color: var(--color-text-muted); font-size: 0.95rem;">
-                                    <a href="tel:+917743989463" style="color: var(--color-gold-light); text-decoration: none; font-weight: 500;">+91-7743989463</a>
+                                    <a href="tel:<?php echo str_replace(' ', '', COMPANY_PHONE); ?>" style="color: var(--color-gold-light); text-decoration: none; font-weight: 500;"><?php echo COMPANY_PHONE; ?></a>
                                 </div>
                             </div>
                         </div>

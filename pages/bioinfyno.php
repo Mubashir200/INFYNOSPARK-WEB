@@ -42,7 +42,7 @@ include __DIR__ . '/../includes/navbar.php';
 
             <!-- Large Centered BioInfyno Device Showcase -->
             <div class="BioInfyno-hero-showcase">
-                <img src="<?php echo asset('images/BioInfyno-device.png'); ?>" alt="BioInfyno Enterprise Biometric Kiosk Hardware" class="BioInfyno-device-img">
+                <img src="<?php echo asset('images/bioinfyno-device.png'); ?>?v=3.0" alt="BioInfyno Enterprise Biometric Kiosk Hardware" class="BioInfyno-device-img">
                 <div class="BioInfyno-hero-badges">
                     <span class="BioInfyno-hero-badge-tag"><i class="fa-solid fa-face-smile"></i> 3D Facial Liveness</span>
                     <span class="BioInfyno-hero-badge-tag"><i class="fa-solid fa-bolt"></i> Sub-200ms Matching</span>

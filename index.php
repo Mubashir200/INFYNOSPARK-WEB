@@ -81,7 +81,7 @@ include __DIR__ . '/includes/navbar.php';
                             <div class="stat-label">Years Of Experience</div>
                         </div>
                         <div class="stat-card glass-card">
-                            <div class="stat-number">50+</div>
+                            <div class="stat-number">100+</div>
                             <div class="stat-label">Clients</div>
                         </div>
                         <div class="stat-card glass-card">

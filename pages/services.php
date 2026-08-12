@@ -39,7 +39,7 @@ include __DIR__ . '/../includes/navbar.php';
                     <span class="services-header-stat-label">Managed Support</span>
                 </div>
                 <div class="services-header-stat-item">
-                    <span class="services-header-stat-number">10+ Years</span>
+                    <span class="services-header-stat-number">5+ Years</span>
                     <span class="services-header-stat-label">Engineering Expertise</span>
                 </div>
             </div>
