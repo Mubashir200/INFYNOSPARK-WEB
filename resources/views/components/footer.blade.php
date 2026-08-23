@@ -82,6 +82,7 @@
                 </p>
                 <ul class="legal-links">
                     <li><a href="{{ route('privacy') }}">Privacy Policy</a></li>
+                    <li><a href="{{ route('terms') }}">Terms of Service</a></li>
                     <li><a href="{{ route('contact.index') }}">Support & Inquiry</a></li>
                 </ul>
             </div>
