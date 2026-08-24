@@ -47,7 +47,8 @@
 
     @include('components.footer')
 
-    <!-- Custom Main JS script -->
+    <!-- Custom Navigation & Main JS scripts -->
+    <script src="{{ asset('assets/js/navigation.js') }}"></script>
     <script src="{{ asset('assets/js/main.js') }}"></script>
 </body>
 </html>
